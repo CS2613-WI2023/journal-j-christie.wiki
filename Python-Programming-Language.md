@@ -1,4 +1,4 @@
-**Entry 1:**
+**Entry 1**
 
 For this entry I will discuss and explain my process for creating the solution outlined in Question 1 from Assignment 1. The first programming language that I was taught is Java, so I will often compare differences between Python and Java. I chose this method of chronicling my learning because I already knew Python and it was not until the 3rd assignments that really started discover new things.
 
