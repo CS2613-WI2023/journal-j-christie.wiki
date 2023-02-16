@@ -65,9 +65,11 @@ console.log(message.substring(7, 12));  // outputs "world"
 console.log(message.toLowerCase());     // outputs "hello, world!"
 console.log(message.toUpperCase());     // outputs "HELLO, WORLD!"
 ```
-**In summary**, strings in JavaScript are a data type that represent a sequence of characters, and can be declared using either single quotes or double quotes. Strings have a number of useful methods for working with text, such as length, `indexOf`, `substring`, `toLowerCase`, and `toUpperCase`.
-Boolean:
-In the context of JavaScript, a boolean is a data type that represents a logical value, either true or false. Booleans are used to represent binary decisions, such as whether a condition is met or not.
+**In summary**, strings in JavaScript are a data type that represent a sequence of characters, and can be declared using either single quotes or double quotes. Strings have a number of useful methods for working with text, such as `length`,`indexOf`, `**substring**`, `toLowerCase`, and `toUpperCase`.
+
+## Boolean:
+A **boolean** is a data type that represents a logical value, either true or false. Booleans are used to represent binary decisions, such as whether a condition is met or not.
+
 Booleans in JavaScript can be declared using the keywords true and false. You can perform operations on booleans using logical operators, such as && (and), || (or), and ! (not). Here are some examples of booleans in JavaScript:
 ```
 const isTrue = true;
@@ -87,9 +89,12 @@ if (isTrue) {
   console.log("The condition is false.");
 }
 ```
-In this example, the if statement checks the value of isTrue, and runs the code in the first block (console.log("The condition is true.");) if it's true, and the code in the second block (console.log("The condition is false.");) if it's false.
-In summary, a boolean in JavaScript is a data type that represents a logical value, either true or false, and can be used to perform operations using logical operators, such as &&, ||, and !. Booleans are often used to control the flow of a program.
-Promises:
+
+In this example, the if statement checks the value of `isTrue`, and runs the code in the first block `console.log("The condition is true.");` if it's  <span style="color: blue;"> true</span>, and the code in the second block `console.log("The condition is false.");` if it's <span style="color: red;">false</span>.
+
+In summary, a **boolean **in JavaScript is a data type that represents a logical value, either true or false, and can be used to perform operations using logical operators, such as `&&`, `||`, and `!`. Booleans are often used to control the flow of a program.
+
+## Promises:
 A Promise is an object representing the eventual completion or failure of an asynchronous operation. Promises are used to handle asynchronous code and provide a way to register callbacks to be called when the asynchronous operation completes or fails.
 Promises in JavaScript are created using the Promise constructor, which takes a function as an argument. The function is called with two arguments, resolve and reject, which are used to signal the completion or failure of the asynchronous operation. Here's an example of creating a Promise:
 ```
