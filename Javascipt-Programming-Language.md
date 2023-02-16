@@ -2,13 +2,29 @@
 
 JavaScript is a high-level, dynamically typed, interpreted programming language that is commonly used for web development. Its syntax is influenced by the **C language**, but it has many unique features and capabilities that make it a versatile language for a wide range of applications. In this comprehensive guide, we will dive into the syntax and **semantics** of JavaScript, the **data structures, and libraries** available, the **supported programming paradigms**, and what lies **under the hood**.
 
+For more information see these links:
+
+[https://developer.mozilla.org/en-US/docs/Learn/JavaScript/First_steps/What_is_JavaScript](https://developer.mozilla.org/en-US/docs/Learn/JavaScript/First_steps/What_is_JavaScript)
+
+[https://stackoverflow.com/questions/32476680/what-does-it-mean-that-javascript-is-dynamic](https://stackoverflow.com/questions/32476680/what-does-it-mean-that-javascript-is-dynamic)
+
+
 # Data Structures and Libraries
+
 
 ## Synapsis:
 
 JavaScript has several built-in data types, including **numbers**, **strings**, **booleans**, **promises**, and **null/undefined values**. It also supports **arrays**, **objects**, and **functions **as **first-class citizens**. In addition, there is a vast array of libraries and frameworks available for JavaScript, such as **jQuery**, **React**, and **Vue.js**.
 
 To effectively use **JavaScript**, it is important to be familiar with the different data structures available and the standard and specialized libraries available. By combining the right data structures and libraries, you can build complex and dynamic applications with ease.
+
+For more information please see these links:
+
+[https://www.freecodecamp.org/news/data-structures-in-javascript-with-examples/](https://www.freecodecamp.org/news/data-structures-in-javascript-with-examples/)
+
+[https://developer.mozilla.org/en-US/docs/Web/JavaScript/Data_structures](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Data_structures)
+
+[https://www.geeksforgeeks.org/what-is-first-class-citizen-in-javascript/](https://www.geeksforgeeks.org/what-is-first-class-citizen-in-javascript/)
 
 
 ## First-class Citizens:
@@ -22,7 +38,9 @@ A **"first-class citizen"** (also known as a **first-class object**) is an entit
 In JavaScript, functions are first-class citizens, which means they can be manipulated and used in the same ways as any other value. This allows for the creation of higher-order functions, which are functions that take other functions as arguments or return functions as results. This is a powerful feature of JavaScript that enables functional programming and makes the language highly expressive and flexible.
 In summary, a first-class citizen in JavaScript is an entity that can be manipulated and used like any other value in the language, and functions are first-class citizens in JavaScript.
 
+
 ## Numbers:
+
 a number is a data type that represents a numerical value. Numbers in JavaScript can be either integers (whole numbers) or floating-point numbers (numbers with a decimal point).
 Numbers in JavaScript are represented using the IEEE 754 standard for floating-point arithmetic, which allows for the representation of a wide range of values. You can perform arithmetic operations, such as addition, subtraction, multiplication, and division, on numbers in JavaScript, and you can also compare numbers using comparison operators, such as `<`, `>`, `<=`, `>=`, `==`, and `!=`.
 Numbers in JavaScript can be written using either **decimal** (base 10) or **hexadecimal** (base 16) notation. Decimal notation uses the familiar digits 0 through 9, and hexadecimal notation uses the digits 0 through 9 and the letters A through F. To write a number in hexadecimal notation, you prefix the number with 0x.
@@ -76,7 +94,8 @@ console.log(message.toUpperCase());     // outputs "HELLO, WORLD!"
 
 A **boolean** is a data type that represents a logical value, either _**true**_ or _**false**_. Booleans are used to represent **binary decisions**, such as whether a condition is met or not.
 
-Booleans in JavaScript can be declared using the keywords _**true**_ and _**false**_. You can perform operations on **booleans** using **logical operators**, such as `&&` (and), `||` (or), and `!` (not). Here are some examples of booleans in JavaScript:
+Booleans in JavaScript can be declared using the keywords _**true**_ and _**false**_. You can perform operations on **booleans** using **logical operators**, such as `&&` (and), `||` (or), and `!` (not). 
+Here are some examples of booleans in JavaScript:
 ```
 const isTrue = true;
 const isFalse = false;
@@ -103,7 +122,8 @@ In this example, the if statement checks the value of `isTrue`, and runs the cod
 
 
 ## Promises:
-A **Promise **is an object representing the eventual completion or failure of an asynchronous operation. **Promises** are used to handle **asynchronous** code and provide a way to register **callbacks** to be called when the asynchronous operation completes or fails.
+
+A **Promise** is an object representing the eventual completion or failure of an asynchronous operation. **Promises** are used to handle **asynchronous** code and provide a way to register **callbacks** to be called when the asynchronous operation completes or fails.
 
 **Promises** in JavaScript are created using the Promise constructor, which takes a function as an argument. The function is called with two arguments, resolve and reject, which are used to signal the completion or failure of the asynchronous operation. 
 Here's an example of creating a Promise:
@@ -117,7 +137,8 @@ const myPromise = new Promise((resolve, reject) => {
 **In this example**, a Promise is created that represents an asynchronous operation that takes one second to complete. The operation is simulated using `setTimeout`, which calls the `resolve` function after one second, signaling the completion of the operation.
 
 
-To use a **Promise**, you call its `then` method, which takes two functions as arguments: the first function is called when the Promise resolves (i.e., the asynchronous operation completes successfully), and the second function is called when the Promise is rejected (i.e., the asynchronous operation fails). Here's an example of using a Promise:
+To use a **Promise**, you call its `then` method, which takes two functions as arguments: the first function is called when the Promise resolves (i.e., the asynchronous operation completes successfully), and the second function is called when the Promise is rejected (i.e., the asynchronous operation fails). 
+Here's an example of using a Promise:
 ```
 myPromise.then(
   result => console.log(result),
@@ -173,7 +194,8 @@ if (!x) {
 ```
 **In this example**, the if statement checks the value of `x`, and runs the code in the block `console.log("x is falsy");` if x is falsy (i.e., if it is null or undefined).
 
-You can use the equality operator `==` or the identity operator `===` to compare values to null or undefined. The equality operator `==` performs type coercion, so it considers null equal to undefined. The identity operator `===` performs strict equality, so it only considers null equal to null and undefined. Here's an example:
+You can use the equality operator `==` or the identity operator `===` to compare values to null or undefined. The equality operator `==` performs type coercion, so it considers null equal to undefined. The identity operator `===` performs strict equality, so it only considers null equal to null and undefined. 
+Here's an example:
 ```
 console.log(x == null);  // outputs "true"
 console.log(x === null);  // outputs "true"
