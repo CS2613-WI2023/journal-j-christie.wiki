@@ -1,4 +1,4 @@
-![jsLogo][jsLogo]
+![jsLogo][jsLogo] ![altjs][altjs] ![nodelogo][nodelogo]
 # Introduction
 
 JavaScript is a high-level, dynamically typed, interpreted programming language that is commonly used for web development. Its syntax is influenced by the **C language**, but it has many unique features and capabilities that make it a versatile language for a wide range of applications. In this comprehensive guide, we will dive into the syntax and **semantics** of JavaScript, the **data structures, and libraries** available, the **supported programming paradigms**, and what lies **under the hood**.
@@ -123,10 +123,9 @@ In this example, the if statement checks the value of `isTrue`, and runs the cod
 
 
 ## Promises:
+![callback][callback]
 
 A **Promise** is an object representing the eventual completion or failure of an asynchronous operation. **Promises** are used to handle **asynchronous** code and provide a way to register **callbacks** to be called when the asynchronous operation completes or fails.
-
-![promise flow chart ](https://miro.medium.com/max/1280/1*IL7o_eRE_9b8m4cUqQvagg.png)
 
 **Promises** in JavaScript are created using the Promise constructor, which takes a function as an argument. The function is called with two arguments, resolve and reject, which are used to signal the completion or failure of the asynchronous operation. 
 Here's an example of creating a Promise:
@@ -139,6 +138,25 @@ const myPromise = new Promise((resolve, reject) => {
 ```
 **In this example**, a Promise is created that represents an asynchronous operation that takes one second to complete. The operation is simulated using `setTimeout`, which calls the `resolve` function after one second, signaling the completion of the operation.
 
+Now lets do similar example but using a callback:
+```javascript
+function getDataFromServer(callback) {
+  // This function simulates retrieving data from a server.
+  // In a real application, this could involve making an HTTP request.
+  setTimeout(function() {
+    var data = {foo: 'bar', baz: 'qux'};
+    callback(data);
+  }, 1000);
+}
+
+function processData(data) {
+  // This function processes the data retrieved from the server.
+  console.log(data.foo);
+  console.log(data.baz);
+}
+
+getDataFromServer(processData);
+```
 
 To use a **Promise**, you call its `then` method, which takes two functions as arguments: the first function is called when the Promise resolves (i.e., the asynchronous operation completes successfully), and the second function is called when the Promise is rejected (i.e., the asynchronous operation fails). 
 Here's an example of using a Promise:
@@ -151,7 +169,9 @@ myPromise.then(
 **In this example**, the then method is called on myPromise, and two functions are passed as arguments: the first function logs the result of the Promise to the console, and the second function logs any errors to the console.
 
 
-**Promises can be chained together** using the then method, allowing you to perform multiple asynchronous operations in sequence. Here's an example of chaining Promises:
+**Promises can be chained together** using the then method, allowing you to perform multiple asynchronous operations in sequence. 
+![promise flow chart ](https://miro.medium.com/max/1280/1*IL7o_eRE_9b8m4cUqQvagg.png)
+Here's an example of chaining Promises:
  ```javascript
 myPromise
   .then(result => {
@@ -464,22 +484,6 @@ counter1();  // outputs 3
 
 Closures in JavaScript allow you to capture the state of a function and its surrounding scope, even after the surrounding scope has returned. This can be useful for creating functions that can remember their state and be used later, even in different contexts.
 
-### Event-driven Programming: 
-JavaScript is often used in event-driven programming. 
-
-Event-driven programming in JavaScript allows you to write code that responds to user and system events, such as mouse clicks, key presses, and network events. This allows you to create dynamic, interactive web pages and applications. 
-Here's an example that demonstrates the usefulness of event-driven programming:
- ```javascript
-let button = document.getElementById("myButton");
-button.addEventListener("click", function() {
-  console.log("Button was clicked!");
-});
-```
-**In this example**, a button element with the id `myButton` is selected using the `getElementById` method. An event listener is then added to the button using the `addEventListener` method, which listens for the click event. When the button is clicked, the function inside the `addEventListener` method is called, and it outputs the message `"Button was clicked!"` to the console.
-
-Event-driven programming in JavaScript allows you to write code that responds to user and system events, such as mouse clicks, key presses, and network events. This can be useful for creating dynamic, interactive web pages and applications, and it is a key aspect of web development with JavaScript
-
-
 ### Asynchronous Execution: 
 JavaScript supports asynchronous execution.
 
@@ -735,20 +739,6 @@ class Rectangle extends Shape {
 ```
 In this example, the `Shape` class defines an abstract `area` method, which throws an error if it is called directly. The `Circle` and `Rectangle` classes extend the `Shape` class and provide concrete implementations of the `area` method, which calculate the area of a circle and a rectangle, respectively.
 
-To use polymorphism in this example, you can create an array of Shape objects and call the area method on each of them:
- ```javascript
-const shapes = [new Circle(5), new Rectangle(10, 20)];
-
-for (const shape of shapes) {
-  console.log(shape.area());
-}
-```
-This will output the areas of the circle and the rectangle to the console, demonstrating that the same method (`area`) can behave differently based on the type of the object it is called on.
-
-This example demonstrates how to use polymorphism in JavaScript to create objects that can behave differently based on their type or the context in which they are used, making your code more flexible and reusable.
-
-These are the main aspects of OOP, and JavaScript supports many of them, although it uses a prototype-based approach to inheritance instead of the more traditional class-based approach. Nevertheless, JavaScript's support for OOP makes it a suitable language for developing object-oriented applications.
-
 ### Functional Programming: 
 Functional programming is a programming paradigm that emphasizes the use of functions to build applications. In functional programming, **functions are treated as first-class citizens**, which means they can be assigned to **variables**, passed as **arguments** to other functions, and returned as **values** from **functions**. This allows you to write code that is more modular, reusable, and maintainable.
 
@@ -766,6 +756,7 @@ JavaScript supports functional programming and provides several features that al
 
 ### Event-Driven Programming: 
 Event-driven programming is a programming paradigm in which the flow of the program is determined by events, such as user actions, network events, or system events. In event-driven programming, you write event handlers, which are functions that respond to events, and you attach these handlers to elements or objects in your program.
+![event][event]
 
 JavaScript is a popular language for event-driven programming, as it provides several features that make it well-suited for building dynamic, interactive web applications. Here are some of the main aspects of event-driven programming and how JavaScript utilizes them:
 
@@ -789,7 +780,7 @@ Related links:
 
 
 # Under the Hood
-
+![underhood][underhood]
 
 ## Synapsis:
 
@@ -850,5 +841,15 @@ The information in this wiki was collected by Justin Christie using a number of 
 Most information was taken from: [Stackoverflow](https://stackoverflow.com/), [Mozilla's MDN web doc](https://developer.mozilla.org/en-US/), [Node.js's API documentation](https://nodejs.org/docs/latest-v17.x/api/), [javascript.info](https://javascript.info/), [Software Engineering Daily](https://softwareengineeringdaily.com/2018/10/03/javascript-and-the-inner-workings-of-your-browser/), [JavaScript for Dummies](https://www.dummies.com/article/technology/programming-web-design/javascript/javascript-for-dummies-cheat-sheet-207619/), [W3schools ](https://www.w3schools.com/whatis/whatis_js.asp) and the links shown throughout this wiki.
 #
 
-[jsLogo]: https://forkpoint.com/wp-content/uploads/js-logo.png "logo"
+#Why don't you try to practice?
+<iframe src="https://www.w3schools.com/js/tryit.asp?filename=tryjs_editor" width="900" height="500"></iframe>
+
+
+[event]: https://miro.medium.com/max/1024/1*4lHHyfEhVB0LnQ3HlhSs8g.png "event loop"
+[callback]: https://i.pinimg.com/originals/18/12/3e/18123ef9880eeaa4f7056675713229fc.jpg "Callback Funny"
+[jsLogo]: https://thesafety.us/images/articles/javascript-logo.png "logo"
+[altjs]: https://assist-software.net/sites/default/files/promoted_images/blog/javascript_logo.png "alt js logo"
+[nodelogo]: https://isotoma.com/assets/img/logos/nodejs-colour.png "node logo"
 [conditional-flowchart]: https://i.stack.imgur.com/PSjYv.png "Conditional Flow Chart"
+[underhood]: https://www.dailydot.com/wp-content/uploads/40f/03/car.gif "underhood"
+[editor]:  "editor"
