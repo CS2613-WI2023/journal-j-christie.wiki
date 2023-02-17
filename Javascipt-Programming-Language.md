@@ -1,3 +1,4 @@
+![jsLogo][jsLogo]
 # Introduction
 
 JavaScript is a high-level, dynamically typed, interpreted programming language that is commonly used for web development. Its syntax is influenced by the **C language**, but it has many unique features and capabilities that make it a versatile language for a wide range of applications. In this comprehensive guide, we will dive into the syntax and **semantics** of JavaScript, the **data structures, and libraries** available, the **supported programming paradigms**, and what lies **under the hood**.
@@ -30,10 +31,15 @@ For more information please see these links:
 ## First-class Citizens:
 
 A **"first-class citizen"** (also known as a **first-class object**) is an entity that can be manipulated and used like any other value in the language. This means that a first-class citizen can be:
+
 **1.**	Assigned to a variable: A first-class citizen can be stored in a variable, just like a number, string, or boolean value.
+
 **2.**	Passed as an argument to a function: A first-class citizen can be passed as an argument to a function, just like any other value.
+
 **3.**	Returned from a function: A first-class citizen can be returned from a function as a result, just like any other value.
+
 **4.**	Stored in an array: A first-class citizen can be stored in an array, just like any other value.
+
 
 In JavaScript, functions are first-class citizens, which means they can be manipulated and used in the same ways as any other value. This allows for the creation of higher-order functions, which are functions that take other functions as arguments or return functions as results. This is a powerful feature of JavaScript that enables functional programming and makes the language highly expressive and flexible.
 
@@ -844,5 +850,5 @@ The information in this wiki was collected by Justin Christie using a number of 
 Most information was taken from: [Stackoverflow](https://stackoverflow.com/), [Mozilla's MDN web doc](https://developer.mozilla.org/en-US/), [Node.js's API documentation](https://nodejs.org/docs/latest-v17.x/api/), [javascript.info](https://javascript.info/), [Software Engineering Daily](https://softwareengineeringdaily.com/2018/10/03/javascript-and-the-inner-workings-of-your-browser/), [JavaScript for Dummies](https://www.dummies.com/article/technology/programming-web-design/javascript/javascript-for-dummies-cheat-sheet-207619/), [W3schools ](https://www.w3schools.com/whatis/whatis_js.asp) and the links shown throughout this wiki.
 #
 
-
+[jsLogo]: https://forkpoint.com/wp-content/uploads/js-logo.png "logo"
 [conditional-flowchart]: https://i.stack.imgur.com/PSjYv.png "Conditional Flow Chart"
