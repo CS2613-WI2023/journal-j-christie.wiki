@@ -14,7 +14,7 @@ For more information see these links:
 
 ## Synapsis:
 
-JavaScript has several built-in data types, including **numbers**, **strings**, **booleans**, **promises**, and **null/undefined values**. It also supports **arrays**, **objects**, and **functions** as **first-class citizens**. In addition, there is a vast array of libraries and frameworks available for JavaScript, such as **jQuery**, **React**, and **Vue.js**.
+JavaScript has several built-in data types, including **numbers**, **strings**, **booleans**, **promises**, and **null/undefined values**. It also supports **arrays**, **objects**, and **functions** as **first-class citizens**. In addition, there is a vast array of libraries and frameworks available for JavaScript, such as [**jQuery**](https://jquery.com/), [**React**](https://reactjs.org/), and [**Vue.js**](https://vuejs.org/).
 
 To effectively use **JavaScript**, it is important to be familiar with the different data structures available and the standard and specialized libraries available. By combining the right data structures and libraries, you can build complex and dynamic applications with ease.
 
@@ -65,10 +65,7 @@ const message = "Hello,\nThis is a message.";
 ```
 You can concatenate (combine) strings in JavaScript using the `+` operator. Here's an example:
  ```javascript
-const firstName = "John";
-const lastName = "Doe";
 const fullName = firstName + " " + lastName;
-console.log(fullName);  // outputs "John Doe"
 ```
 You can also use template literals (introduced in ECMAScript 6) to concatenate strings in a more readable way. Template literals use backticks **(`)**  instead of quotes, and expressions within the template literal are evaluated and included in the result. Here's an example:
  ```javascript
@@ -81,11 +78,8 @@ console.log(fullName);  // outputs "John Doe"
 Strings in JavaScript have a number of useful methods for working with text, such as `length` (to get the length of the string), `indexOf` (to find the position of a substring), `substring` (to extract a portion of the string), and `toLowerCase` and `toUpperCase` (to convert the string to lowercase or uppercase, respectively). Here's an example that demonstrates some of these methods:
  ```javascript
 const message = "Hello, world!";
-console.log(message.length);        // outputs 13
 console.log(message.indexOf("world"));  // outputs 7
 console.log(message.substring(7, 12));  // outputs "world"
-console.log(message.toLowerCase());     // outputs "hello, world!"
-console.log(message.toUpperCase());     // outputs "HELLO, WORLD!"
 ```
 
 **In conclusion**, Strings in JavaScript are a data type that represent a sequence of characters, and can be declared using either **single quotes or double quotes**. Strings have a number of useful methods for working with text, such as `length`,`indexOf`, `substring`, `toLowerCase`, and `toUpperCase`.
@@ -125,6 +119,8 @@ In this example, the if statement checks the value of `isTrue`, and runs the cod
 ## Promises:
 
 A **Promise** is an object representing the eventual completion or failure of an asynchronous operation. **Promises** are used to handle **asynchronous** code and provide a way to register **callbacks** to be called when the asynchronous operation completes or fails.
+
+![promise flow chart ](https://miro.medium.com/max/1280/1*IL7o_eRE_9b8m4cUqQvagg.png)
 
 **Promises** in JavaScript are created using the Promise constructor, which takes a function as an argument. The function is called with two arguments, resolve and reject, which are used to signal the completion or failure of the asynchronous operation. 
 Here's an example of creating a Promise:
@@ -557,7 +553,7 @@ See figure 1 for a brief overview:
 
 
 
-![fig.1](https://i.stack.imgur.com/PSjYv.png)
+![fig.1][conditional-flowchart]
 fig.1
 
 
@@ -849,4 +845,4 @@ Most information was taken from: [Stackoverflow](https://stackoverflow.com/), [M
 #
 
 
-
+[conditional-flowchart]: https://i.stack.imgur.com/PSjYv.png "Conditional Flow Chart"
