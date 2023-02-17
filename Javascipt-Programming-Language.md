@@ -842,7 +842,7 @@ Most information was taken from: [Stackoverflow](https://stackoverflow.com/), [M
 #
 
 #Why don't you try to practice?
-<iframe src="https://www.w3schools.com/js/tryit.asp?filename=tryjs_editor" width="900" height="500"></iframe>
+
 
 
 [event]: https://miro.medium.com/max/1024/1*4lHHyfEhVB0LnQ3HlhSs8g.png "event loop"
@@ -852,4 +852,3 @@ Most information was taken from: [Stackoverflow](https://stackoverflow.com/), [M
 [nodelogo]: https://isotoma.com/assets/img/logos/nodejs-colour.png "node logo"
 [conditional-flowchart]: https://i.stack.imgur.com/PSjYv.png "Conditional Flow Chart"
 [underhood]: https://www.dailydot.com/wp-content/uploads/40f/03/car.gif "underhood"
-[editor]:  "editor"
