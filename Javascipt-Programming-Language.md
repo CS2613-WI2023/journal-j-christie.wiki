@@ -768,8 +768,11 @@ JavaScript is a popular language for event-driven programming, as it provides se
 **In conclusion**, event-driven programming is a programming paradigm in which the flow of the program is determined by events. JavaScript is a popular language for event-driven programming, as it provides several features that make it well-suited for building dynamic, interactive web applications, such as event handling, callbacks, asynchronous execution, and event bubbling and capturing. By utilizing these features, you can write code that responds to user and system events and creates a dynamic, interactive user experience.
 
 Related links:
+
 [https://byby.dev/js-paradigms](https://byby.dev/js-paradigms)
+
 [https://javascript.plainenglish.io/what-are-javascript-programming-paradigms-3ef0f576dfdb](https://javascript.plainenglish.io/what-are-javascript-programming-paradigms-3ef0f576dfdb)
+
 [https://dev.to/alamin__yusuf/paradigms-in-javascript-1m31](https://dev.to/alamin__yusuf/paradigms-in-javascript-1m31)
 
 
@@ -798,8 +801,11 @@ JavaScript is a flexible and versatile language, and it can be used to interface
 JavaScript is often used in combination with other languages, such as HTML, CSS, and server-side technologies like Node.js. JavaScript can also interface with other languages through libraries and APIs, such as the JavaScript-C++ interface provided by the [Emscripten ](https://emscripten.org/) toolchain.
 
 Related Links:
+
 [https://medium.com/javascript-scene/what-is-this-the-inner-workings-of-javascript-objects-d397bfa0708a](https://medium.com/javascript-scene/what-is-this-the-inner-workings-of-javascript-objects-d397bfa0708a)
+
 [https://developer.mozilla.org/en-US/docs/Web/JavaScript/Memory_Management](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Memory_Management)
+
 [https://developer.mozilla.org/en-US/docs/Web/JavaScript/Inheritance_and_the_prototype_chain](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Inheritance_and_the_prototype_chain)
 
 # Conclusion
@@ -829,7 +835,7 @@ JavaScript is a versatile and flexible language that has a wide range of uses be
 
 # 
 The information in this wiki was collected by Justin Christie using a number of sources.
-Most information was taken from: [Stackoverflow](https://stackoverflow.com/), Mozilla's [MDN web doc](https://developer.mozilla.org/en-US/), Node.js's [API documentation](https://nodejs.org/docs/latest-v17.x/api/), [javascript.info](https://javascript.info/), [Software Engineering Daily](https://softwareengineeringdaily.com/2018/10/03/javascript-and-the-inner-workings-of-your-browser/), [JavaScript for Dummies](https://www.dummies.com/article/technology/programming-web-design/javascript/javascript-for-dummies-cheat-sheet-207619/), [W3schools ](https://www.w3schools.com/whatis/whatis_js.asp) and the links shown throughout this wiki.
+Most information was taken from: [Stackoverflow](https://stackoverflow.com/), [Mozilla's MDN web doc](https://developer.mozilla.org/en-US/), [Node.js's API documentation](https://nodejs.org/docs/latest-v17.x/api/), [javascript.info](https://javascript.info/), [Software Engineering Daily](https://softwareengineeringdaily.com/2018/10/03/javascript-and-the-inner-workings-of-your-browser/), [JavaScript for Dummies](https://www.dummies.com/article/technology/programming-web-design/javascript/javascript-for-dummies-cheat-sheet-207619/), [W3schools ](https://www.w3schools.com/whatis/whatis_js.asp) and the links shown throughout this wiki.
 
 
 
