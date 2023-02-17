@@ -841,8 +841,8 @@ The information in this wiki was collected by Justin Christie using a number of 
 Most information was taken from: [Stackoverflow](https://stackoverflow.com/), [Mozilla's MDN web doc](https://developer.mozilla.org/en-US/), [Node.js's API documentation](https://nodejs.org/docs/latest-v17.x/api/), [javascript.info](https://javascript.info/), [Software Engineering Daily](https://softwareengineeringdaily.com/2018/10/03/javascript-and-the-inner-workings-of-your-browser/), [JavaScript for Dummies](https://www.dummies.com/article/technology/programming-web-design/javascript/javascript-for-dummies-cheat-sheet-207619/), [W3schools ](https://www.w3schools.com/whatis/whatis_js.asp) and the links shown throughout this wiki.
 #
 
-#Why don't you try to practice?
-
+# Why don't you try to practice?
+[https://j-christie.github.io/html/editor.html](https://j-christie.github.io/html/editor.html)
 
 
 [event]: https://miro.medium.com/max/1024/1*4lHHyfEhVB0LnQ3HlhSs8g.png "event loop"
@@ -852,3 +852,4 @@ Most information was taken from: [Stackoverflow](https://stackoverflow.com/), [M
 [nodelogo]: https://isotoma.com/assets/img/logos/nodejs-colour.png "node logo"
 [conditional-flowchart]: https://i.stack.imgur.com/PSjYv.png "Conditional Flow Chart"
 [underhood]: https://www.dailydot.com/wp-content/uploads/40f/03/car.gif "underhood"
+
