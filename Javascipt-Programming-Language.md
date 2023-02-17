@@ -836,7 +836,7 @@ JavaScript is a versatile and flexible language that has a wide range of uses be
 # 
 The information in this wiki was collected by Justin Christie using a number of sources.
 Most information was taken from: [Stackoverflow](https://stackoverflow.com/), [Mozilla's MDN web doc](https://developer.mozilla.org/en-US/), [Node.js's API documentation](https://nodejs.org/docs/latest-v17.x/api/), [javascript.info](https://javascript.info/), [Software Engineering Daily](https://softwareengineeringdaily.com/2018/10/03/javascript-and-the-inner-workings-of-your-browser/), [JavaScript for Dummies](https://www.dummies.com/article/technology/programming-web-design/javascript/javascript-for-dummies-cheat-sheet-207619/), [W3schools ](https://www.w3schools.com/whatis/whatis_js.asp) and the links shown throughout this wiki.
-
+#
 
 
 
