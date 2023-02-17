@@ -535,8 +535,187 @@ function sum(a, b) {
 
 # Supported Paradigms
 ## Synapsis:
-JavaScript supports several programming paradigms, including object-oriented, functional, and procedural programming. It also supports declarative and imperative programming styles. JavaScript uses pass-by-value semantics, but objects are passed by reference. The language also supports dynamic typing, meaning that the type of a variable can change during runtime.
-One of the most important features of JavaScript is its support for object-oriented programming. This allows for the creation of objects and classes and supports inheritance and polymorphism. JavaScript also has functional capabilities, including the use of closures, higher-order functions, and the this keyword.
+JavaScript supports several programming paradigms, including **object-oriented**, **functional**, and **procedural** programming. It also supports **declarative** and **imperative** programming styles. JavaScript uses** pass-by-value** semantics, but objects are passed by **reference**. The language also supports **dynamic typing**, meaning that the type of a variable can change during runtime.
+One of the most important features of JavaScript is its support for **object-oriented programming**. This allows for the creation of objects and classes and supports **inheritance** and **polymorphism**. JavaScript also has functional capabilities, including the use of **closures**, **higher-order functions**, and the **this** keyword.
+
+### Imperative Programming: 
+Imperative programming is a programming paradigm that emphasizes the description of the steps the computer should take to achieve a certain task. The main aspects of imperative programming are:
+
+**Variables**: Imperative programming uses variables to store values that can be manipulated throughout the program's execution. In JavaScript, variables can be declared using the var, let, or const keywords.
+
+**Control Structures**: Imperative programming uses control structures, such as if statements, for loops, and while loops, to control the flow of the program. JavaScript supports all of these control structures, allowing you to make decisions and repeat actions based on the values of variables.
+
+**Procedures**: Imperative programming uses procedures, also known as functions, to encapsulate a block of code that can be reused throughout the program. JavaScript supports functions, which can be declared using the function keyword and can accept parameters and return values.
+
+**Mutable State**: Imperative programming allows you to change the state of the program, such as the values stored in variables, throughout the program's execution. JavaScript supports mutable state, allowing you to change the values stored in variables as the program executes.
+
+### Object-Oriented Programming (OOP): 
+Object-Oriented Programming (OOP) is a programming paradigm based on the concept of **"objects"**, which can contain data and code that manipulates the data. 
+
+**The main aspects of OOP are:**
+
+**Objects**: Objects are instances of classes and represent real-world entities, such as a person, a bank account, or a car. In JavaScript, objects can be created using object literals or by using a constructor function.
+
+**Classes**: Classes define the blueprint for objects, specifying the attributes and behavior that objects of that class will have. In JavaScript, classes can be created using class declarations or class expressions, and objects can be created using the `new` operator.
+In JavaScript, classes can be declared using class declarations or class expressions. 
+Here's an example of declaring a class using a class declaration:
+```
+class Person {
+  constructor(name, age) {
+    this.name = name;
+    this.age = age;
+  }
+
+  sayHello() {
+    console.log(`Hello, my name is ${this.name} and I am ${this.age} years old.`);
+  }
+}
+```
+**In this example**, we have defined a class called `Person` with a constructor that takes two parameters: `name` and `age`. The constructor sets the name and age properties of the object.
+
+We have also defined a method called `sayHello` that outputs a message to the console. To create an instance of the Person class, you can use the new operator:
+```
+const person = new Person("John Doe", 30);
+person.sayHello();
+```
+This will create a new instance of the `Person` class and call its `sayHello` method, which will output the message `"Hello, my name is John Doe and I am 30 years old"`. to the console.
+
+**Inheritance**: Inheritance allows one class to inherit the properties and methods of another class, allowing you to create new classes that are specialized versions of existing classes. In JavaScript, inheritance is achieved through prototype-based inheritance, where objects can inherit from other objects. 
+To demonstrate inheritance, let's extend the Person class from the previous example and create a new class called Student:
+```class Student extends Person {
+  constructor(name, age, major) {
+    super(name, age);
+    this.major = major;
+  }
+
+  sayHello() {
+    console.log(`Hello, my name is ${this.name} and I am ${this.age} years old. I am studying ${this.major}.`);
+  }
+}
+```
+**In this example**, the `Student` class extends the `Person` class using the `extends` keyword. This means that the `Student` class will inherit all the properties and methods of the `Person` class. The `Student` class also has its own constructor, which takes an additional parameter major, and its own implementation of the `sayHello` method, which adds the student's major to the message.
+
+To create an instance of the `Student` class, you can use the `new` operator in the same way as with the `Person` class:
+```
+const student = new Student("Jane Doe", 25, "Computer Science");
+student.sayHello();
+```
+This will create a new instance of the `Student` class and call its `sayHello` method, which will output the message `"Hello, my name is Jane Doe and I am 25 years old. I am studying Computer Science."` to the console.
+
+**Encapsulation**: Encapsulation is a fundamental concept in Object-Oriented Programming (OOP) that refers to the idea of keeping the internal state of an object hidden from the rest of the program, and only exposing a public interface for interacting with the object. Encapsulation is used to promote the separation of concerns and to reduce the coupling between different parts of the program.
+
+In JavaScript, encapsulation can be achieved by using closures and by using the this keyword to access the object's properties and methods. Here's an example that demonstrates encapsulation in JavaScript:
+```
+class BankAccount {
+  constructor(balance) {
+    this._balance = balance;
+  }
+
+  get balance() {
+    return this._balance;
+  }
+
+  set balance(value) {
+    if (value < 0) {
+      console.log("Error: balance cannot be negative.");
+      return;
+    }
+    this._balance = value;
+  }
+
+  deposit(amount) {
+    this.balance += amount;
+  }
+
+  withdraw(amount) {
+    this.balance -= amount;
+  }
+}
+```
+**In this example**, the `BankAccount` class has a `balance` property, but it is declared with an underscore prefix `_balance` to indicate that it should be treated as private. The class also has a `get` **accessor** for the `balance` property, which returns the value of the private `_balance` property, and a set accessor for the `balance` property, which validates the value being set and sets the value of the private `_balance` property.
+
+The public interface of the `BankAccount` class consists of the `deposit` and `withdraw` methods, which allow you to manipulate the `balance`, and the `balance` property, which allows you to access the `balance`. However, the internal state of the object is hidden from the rest of the program, making it more difficult to accidentally or intentionally modify the `balance` in an invalid way.
+
+This example demonstrates how to use encapsulation in JavaScript to create objects with a well-defined public interface and to keep their internal state hidden from the rest of the program.
+
+**Polymorphism**: Polymorphism is a concept in Object-Oriented Programming (OOP) that refers to the ability of objects to take on multiple forms, such as having multiple implementations of a method for different types of objects. Polymorphism is used to create more flexible and reusable code, by allowing objects to behave in different ways based on their type or the context in which they are used.
+
+In JavaScript, polymorphism can be achieved through function overloading and by using the `instanceof` operator to determine the type of an object. Here's an example that demonstrates polymorphism in JavaScript:
+```
+class Shape {
+  area() {
+    throw new Error("This method must be overridden.");
+  }
+}
+
+class Circle extends Shape {
+  constructor(radius) {
+    super();
+    this.radius = radius;
+  }
+
+  area() {
+    return Math.PI * this.radius * this.radius;
+  }
+}
+
+class Rectangle extends Shape {
+  constructor(width, height) {
+    super();
+    this.width = width;
+    this.height = height;
+  }
+
+  area() {
+    return this.width * this.height;
+  }
+}
+```
+In this example, the `Shape` class defines an abstract `area` method, which throws an error if it is called directly. The `Circle` and `Rectangle` classes extend the `Shape` class and provide concrete implementations of the `area` method, which calculate the area of a circle and a rectangle, respectively.
+
+To use polymorphism in this example, you can create an array of Shape objects and call the area method on each of them:
+```
+const shapes = [new Circle(5), new Rectangle(10, 20)];
+
+for (const shape of shapes) {
+  console.log(shape.area());
+}
+```
+This will output the areas of the circle and the rectangle to the console, demonstrating that the same method (`area`) can behave differently based on the type of the object it is called on.
+
+This example demonstrates how to use polymorphism in JavaScript to create objects that can behave differently based on their type or the context in which they are used, making your code more flexible and reusable.
+
+These are the main aspects of OOP, and JavaScript supports many of them, although it uses a prototype-based approach to inheritance instead of the more traditional class-based approach. Nevertheless, JavaScript's support for OOP makes it a suitable language for developing object-oriented applications.
+
+### Functional Programming: 
+Functional programming is a programming paradigm that emphasizes the use of functions to build applications. In functional programming, **functions are treated as first-class citizens**, which means they can be assigned to **variables**, passed as **arguments** to other functions, and returned as **values** from **functions**. This allows you to write code that is more modular, reusable, and maintainable.
+
+JavaScript supports functional programming and provides several features that allow you to write functional code. Here are some of the main aspects of functional programming and how JavaScript utilizes them:
+
+**Immutable data**: In functional programming, you try to minimize the use of state and mutable data, as these can lead to bugs and make your code harder to understand. JavaScript provides several ways to create and manipulate immutable data, such as using the const keyword or using functional methods such as map and filter that return new arrays, instead of modifying existing ones.
+
+**Higher-order functions**: Functions that take other functions as arguments or return functions as their result are called higher-order functions. Higher-order functions are a powerful tool in functional programming, as they allow you to write reusable, composable code. JavaScript provides several higher-order functions, such as map, filter, and reduce, that you can use to process arrays and other collections of data.
+
+**Pure functions**: In functional programming, you try to write functions that are pure, meaning they have no side effects and always return the same result given the same input. JavaScript provides several features that allow you to write pure functions, such as closure and the functional methods provided by the Array prototype.
+
+**Currying**: Currying is the process of transforming a function that takes multiple arguments into a sequence of functions that each take a single argument. Currying is a powerful tool in functional programming, as it allows you to create new functions by partial application of arguments. JavaScript provides several ways to curry functions, such as using closure or using functional libraries such as [**Ramda**](https://ramdajs.com/) or [**Lodash**](https://lodash.com/).
+
+**In conclusion**, functional programming is a programming paradigm that emphasizes the use of functions to build applications. JavaScript supports functional programming and provides several features that allow you to write functional code, such as immutable data, higher-order functions, pure functions, and currying. By utilizing these features, you can write code that is more modular, reusable, and maintainable.
+
+### Event-Driven Programming: 
+Event-driven programming is a programming paradigm in which the flow of the program is determined by events, such as user actions, network events, or system events. In event-driven programming, you write event handlers, which are functions that respond to events, and you attach these handlers to elements or objects in your program.
+
+JavaScript is a popular language for event-driven programming, as it provides several features that make it well-suited for building dynamic, interactive web applications. Here are some of the main aspects of event-driven programming and how JavaScript utilizes them:
+
+**Event handling**: JavaScript provides several ways to handle events, such as using the `addEventListener` method to attach event handlers to [**DOM elements**](https://www.w3schools.com/js/js_htmldom_elements.asp), or using the `on` method provided by libraries such as [**jQuery**](https://jquery.com/). Event handlers can respond to a variety of events, such as mouse clicks, key presses, network events, and more.
+
+**Callbacks**: In event-driven programming, you often need to write functions that are called when events occur. These functions are called callbacks. JavaScript supports callbacks and provides several ways to pass them as arguments to event-handling functions.
+
+**Asynchronous execution**: In event-driven programming, you often need to perform long-running or blocking operations, such as network requests or disk I/O, without freezing the user interface. JavaScript provides several ways to perform asynchronous execution, such as using the `setTimeout` function, the `setInterval` function, or the `Promise` object.
+
+**Event bubbling and capturing**: JavaScript provides two phases for event handling: bubbling and capturing. In the bubbling phase, events are first handled by the target element and then bubbled up to its parent elements. In the capturing phase, events are first handled by the parent elements and then captured by the target element. JavaScript provides several ways to control the phase of event handling, such as using the `useCapture` argument of the `addEventListener` method.
+
+**In conclusion**, event-driven programming is a programming paradigm in which the flow of the program is determined by events. JavaScript is a popular language for event-driven programming, as it provides several features that make it well-suited for building dynamic, interactive web applications, such as event handling, callbacks, asynchronous execution, and event bubbling and capturing. By utilizing these features, you can write code that responds to user and system events and creates a dynamic, interactive user experience.
 
 
 # Under the Hood
