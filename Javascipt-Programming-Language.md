@@ -46,7 +46,7 @@ Numbers in JavaScript are represented using the IEEE 754 standard for floating-p
 Numbers in JavaScript can be written using either **decimal** (base 10) or **hexadecimal** (base 16) notation. Decimal notation uses the familiar digits 0 through 9, and hexadecimal notation uses the digits 0 through 9 and the letters A through F. To write a number in hexadecimal notation, you prefix the number with 0x.
 
 Here are some examples of numbers in JavaScript:
-```
+ ```javascript
 42        // an integer
 3.14      // a floating-point number
 0xFF      // a hexadecimal number
@@ -58,20 +58,20 @@ Here are some examples of numbers in JavaScript:
 ## Strings:
 A string is a data type that represents a sequence of characters. Strings are used to represent text, such as names, addresses, or messages.
 Strings in JavaScript can be declared using either single quotes `'` or double quotes `"`. You can include special characters, such as newlines or quotes, within a string by escaping them with a backslash `\`. Here are some examples of strings in JavaScript:
-```
+ ```javascript
 const name = "John Doe";
 const address = '123 Main St.';
 const message = "Hello,\nThis is a message.";
 ```
 You can concatenate (combine) strings in JavaScript using the `+` operator. Here's an example:
-```
+ ```javascript
 const firstName = "John";
 const lastName = "Doe";
 const fullName = firstName + " " + lastName;
 console.log(fullName);  // outputs "John Doe"
 ```
 You can also use template literals (introduced in ECMAScript 6) to concatenate strings in a more readable way. Template literals use backticks **(`)**  instead of quotes, and expressions within the template literal are evaluated and included in the result. Here's an example:
-```
+ ```javascript
 const firstName = "John";
 const lastName = "Doe";
 const fullName = `${firstName} ${lastName}`;
@@ -79,7 +79,7 @@ console.log(fullName);  // outputs "John Doe"
 ```
 
 Strings in JavaScript have a number of useful methods for working with text, such as `length` (to get the length of the string), `indexOf` (to find the position of a substring), `substring` (to extract a portion of the string), and `toLowerCase` and `toUpperCase` (to convert the string to lowercase or uppercase, respectively). Here's an example that demonstrates some of these methods:
-```
+ ```javascript
 const message = "Hello, world!";
 console.log(message.length);        // outputs 13
 console.log(message.indexOf("world"));  // outputs 7
@@ -97,7 +97,7 @@ A **boolean** is a data type that represents a logical value, either _**true**_ 
 
 Booleans in JavaScript can be declared using the keywords _**true**_ and _**false**_. You can perform operations on **booleans** using **logical operators**, such as `&&` (and), `||` (or), and `!` (not). 
 Here are some examples of booleans in JavaScript:
-```
+ ```javascript
 const isTrue = true;
 const isFalse = false;
 
@@ -108,7 +108,7 @@ console.log(!isTrue);            // outputs false
 
 
 Booleans are often used to control the flow of a program, such as in an if statement:
-```
+ ```javascript
 const isTrue = true;
 
 if (isTrue) {
@@ -128,7 +128,7 @@ A **Promise** is an object representing the eventual completion or failure of an
 
 **Promises** in JavaScript are created using the Promise constructor, which takes a function as an argument. The function is called with two arguments, resolve and reject, which are used to signal the completion or failure of the asynchronous operation. 
 Here's an example of creating a Promise:
-```
+ ```javascript
 const myPromise = new Promise((resolve, reject) => {
   setTimeout(() => {
     resolve("The operation was successful.");
@@ -140,7 +140,7 @@ const myPromise = new Promise((resolve, reject) => {
 
 To use a **Promise**, you call its `then` method, which takes two functions as arguments: the first function is called when the Promise resolves (i.e., the asynchronous operation completes successfully), and the second function is called when the Promise is rejected (i.e., the asynchronous operation fails). 
 Here's an example of using a Promise:
-```
+ ```javascript
 myPromise.then(
   result => console.log(result),
   error => console.error(error)
@@ -150,7 +150,7 @@ myPromise.then(
 
 
 **Promises can be chained together** using the then method, allowing you to perform multiple asynchronous operations in sequence. Here's an example of chaining Promises:
-```
+ ```javascript
 myPromise
   .then(result => {
     console.log(result);
@@ -173,21 +173,21 @@ myPromise
 **null and undefined** are special values that represent the absence of a value.
 
 `undefined` is a value that is automatically assigned to a variable when it is declared, but no value is explicitly assigned to it. Here's an example:
-```
+ ```javascript
 let x;
 console.log(x);  // outputs "undefined"
 ```
 
 `null` is a value that represents the intentional absence of any object value. It can be assigned to a variable to explicitly indicate that the variable has no value. 
 Here's an example:
-```
+ ```javascript
 let x = null;
 console.log(x);  // outputs "null"
 ```
 
 Both null and undefined are **falsy** values, meaning that they evaluate to **false** when used in a **boolean** context. 
 Here's an example:
-```
+ ```javascript
 if (!x) {
   console.log("x is falsy");
 }
@@ -196,7 +196,7 @@ if (!x) {
 
 You can use the equality operator `==` or the identity operator `===` to compare values to null or undefined. The equality operator `==` performs type coercion, so it considers null equal to undefined. The identity operator `===` performs strict equality, so it only considers null equal to null and undefined. 
 Here's an example:
-```
+ ```javascript
 console.log(x == null);  // outputs "true"
 console.log(x === null);  // outputs "true"
 console.log(x == undefined);  // outputs "true"
@@ -212,7 +212,7 @@ An **array** is a data structure that represents a collection of elements, which
 
 **Arrays** in **JavaScript** are created using square brackets `[]`, with each element separated by a comma. 
 Here's an example of creating an array:
-```
+ ```javascript
 const numbers = [1, 2, 3, 4, 5];
 const names = ["John", "Jane", "Jim"];
 const mixed = [1, "John", true];
@@ -220,7 +220,7 @@ const mixed = [1, "John", true];
 **In this example**, three arrays are created: numbers is an array of numbers, names is an array of strings, and mixed is an array of a mixture of different types.
 
 You can access individual elements in an array using square brackets and an index, which starts at 0. Here's an example of accessing elements in an array:
-```
+ ```javascript
 console.log(numbers[0]);  // outputs "1"
 console.log(names[1]);    // outputs "Jane"
 console.log(mixed[2]);    // outputs "true"
@@ -228,7 +228,7 @@ console.log(mixed[2]);    // outputs "true"
 **In this example**, the first **element** of `numbers` is accessed and logged to the console, the second element of names is accessed and logged to the console, and the third element of mixed is accessed and logged to the console.
 
 **Arrays** in JavaScript have a number of useful methods for working with collections of data, such as `length` (to get the length of the array), `push` (to add elements to the end of the array), `pop` (to remove the last element from the array), `shift` (to remove the first element from the array), and `unshift` (to add elements to the beginning of the array). Here's an example that demonstrates some of these methods:
-```
+ ```javascript
 console.log(numbers.length);  // outputs "5"
 numbers.push(6);
 console.log(numbers);  // outputs "[1, 2, 3, 4, 5, 6]"
@@ -250,7 +250,7 @@ An **object** is a data structure that represents a collection of **key-value pa
 
 Objects in JavaScript are created using curly braces `{}`, with properties separated by **commas**. Properties are represented as key-value pairs, with the **key followed by a colon** and the value. 
 Here's an example of creating an object:
-```
+ ```javascript
 const person = {
   name: "John Doe",
   age: 30,
@@ -261,7 +261,7 @@ const person = {
 
 You can access the values of an object using dot notation `object.property` or bracket notation `object["property"]`. 
 Here's an example of accessing the values of an object:
-```
+ ```javascript
 console.log(person.name);  // outputs "John Doe"
 console.log(person["age"]);  // outputs "30"
 console.log(person.isMarried);  // outputs "true"
@@ -269,7 +269,7 @@ console.log(person.isMarried);  // outputs "true"
 **In this example,** the values of the name, age, and `isMarried` properties of the person object are accessed and logged to the console.
 
 You can add, modify, and delete properties of an object using assignment `object.property = value` or bracket notation `object["property"] = value`. Here's an example of modifying the properties of an object:
-```
+ ```javascript
 person.name = "Jane Doe";
 person.age = 31;
 person.isMarried = false;
@@ -288,7 +288,7 @@ console.log(person);  // outputs "{ name: 'Jane Doe', age: 31 }"
 
 Functions in JavaScript are declared using the `function` **keyword**, followed by a **name** (which is optional), a list of **parameters** in parentheses (which is also optional), and a body of code in curly braces. 
 Here's an example of declaring a function:
-```
+ ```javascript
 function greet(name) {
   console.log("Hello, " + name + "!");
 }
@@ -297,13 +297,13 @@ function greet(name) {
 
 To call a function, you simply write the name of the function, followed by its arguments in parentheses. 
 Here's an example of calling a function:
-```
+ ```javascript
 greet("John");  // outputs "Hello, John!"
 ```
 **In this example,** the greet function is called with the argument "John", and the greeting is logged to the console.
 
 Functions in JavaScript can return values using the return keyword. The return keyword is used to specify the value that should be returned by the function. Here's an example of a function that returns a value:
-```
+ ```javascript
 function add(a, b) {
   return a + b;
 }
@@ -312,7 +312,7 @@ function add(a, b) {
 
 Functions can also be assigned to variables, and passed as arguments to other functions. This allows you to create reusable and composable code. 
 Here's an example of a function that takes another function as an argument:
-```
+ ```javascript
 function callFunction(fn, x) {
   return fn(x);
 }
@@ -352,7 +352,7 @@ JavaScript uses a loose typing system.
 
 Loose typing in JavaScript allows for greater flexibility and ease of use in your code, as it allows variables to change type dynamically and automatically converts values between types as needed. This means that the type of a variable can change dynamically at runtime, and that type coercion can occur automatically when values of different types are used together in expressions.
 Here's an example that demonstrates the usefulness of loose typing:
-```
+ ```javascript
 let x = 42;
 console.log(typeof x);  // outputs "number"
 
@@ -365,7 +365,7 @@ console.log(typeof x);  // outputs "boolean"
 **In this example**, the variable `x` is first assigned the value `42`, which is a number. The `typeof` operator is used to determine the type of the variable, and it outputs "number". The variable `x` is then reassigned the value `"Hello, world!"`, which is a `string`, and the `typeof` operator outputs `"string"`. Finally, the variable `x` is reassigned the value `true`, which is a `boolean`, and the `typeof` operator outputs `"boolean"`.
 
 Another example of the usefulness of loose typing is automatic type conversion:
-```
+ ```javascript
 let x = "42";
 let y = Number(x);
 console.log(typeof x);  // outputs "string"
@@ -378,7 +378,7 @@ JavaScript has a dynamic object model
 
 The dynamic object model in JavaScript allows for greater flexibility and ease of use in your code, as it allows you to add, modify, and delete properties and methods of objects at runtime. 
 Here's an example that demonstrates the usefulness of the dynamic object model:
-```
+ ```javascript
 let person = {
   name: "John Doe",
   age: 30
@@ -395,7 +395,7 @@ console.log(person.age);  // outputs undefined
 **In this example**, an object named person is created with two properties: name and age. The values of these properties are accessed using dot notation, and they are output to the console. A new property named email is then added to the person object, and its value is accessed and output to the console. Finally, the age property is deleted from the person object, and its value is accessed and output to the console.
 
 Another example of the usefulness of the dynamic object model is inheritance:
-```
+ ```javascript
 let person = {
   name: "John Doe",
   age: 30
@@ -414,7 +414,7 @@ JavaScript uses a prototype-based inheritance model.
 
 Prototype-based inheritance in JavaScript allows you to create new objects that inherit properties and methods from other objects, without the need for classes. This allows for greater flexibility and ease of use in your code, as you can reuse and extend existing objects to create new objects. 
 Here's an example that demonstrates the usefulness of prototype-based inheritance:
-```
+ ```javascript
 let person = {
   name: "John Doe",
   age: 30,
@@ -441,7 +441,7 @@ JavaScript supports closures.
 
 Closures in JavaScript allow you to capture the state of a function and its surrounding scope, even after the surrounding scope has returned. This allows you to create functions that can remember their state and be used later, even in different contexts. 
 Here's an example that demonstrates the usefulness of closures:
-```
+ ```javascript
 function createCounter() {
   let count = 0;
   return function() {
@@ -467,7 +467,7 @@ JavaScript is often used in event-driven programming.
 
 Event-driven programming in JavaScript allows you to write code that responds to user and system events, such as mouse clicks, key presses, and network events. This allows you to create dynamic, interactive web pages and applications. 
 Here's an example that demonstrates the usefulness of event-driven programming:
-```
+ ```javascript
 let button = document.getElementById("myButton");
 button.addEventListener("click", function() {
   console.log("Button was clicked!");
@@ -483,7 +483,7 @@ JavaScript supports asynchronous execution.
 
 Asynchronous execution in JavaScript allows you to run long-running or blocking operations, such as network requests or disk I/O, without freezing the user interface. This allows you to create responsive and fast web pages and applications, as the user can continue to interact with the page while the background operations are executing. 
 Here's an example that demonstrates the usefulness of asynchronous execution:
-```
+ ```javascript
 let button = document.getElementById("myButton");
 button.addEventListener("click", function() {
   console.log("Button was clicked!");
@@ -502,7 +502,7 @@ JavaScript supports first-class functions.
 
 First-class functions in JavaScript allow you to treat functions as values that can be assigned to variables, passed as arguments to other functions, and returned as values from functions. This allows you to write more flexible and reusable code, as you can manipulate functions in the same way that you manipulate other values such as numbers, strings, and objects. 
 Here's an example that demonstrates the usefulness of first-class functions:
-```
+ ```javascript
 let greet = function(name) {
   return "Hello, " + name;
 };
@@ -524,7 +524,7 @@ First-class functions in JavaScript allow you to treat functions as values that 
 
 The syntax of JavaScript is similar to that of other C-style programming languages, and uses a mix of statements, expressions, and operators to define the behavior of the program. 
 For example, the following code defines a simple function that calculates the sum of two numbers:
-```
+ ```javascript
 function sum(a, b) {
   return a + b;
 }
@@ -565,7 +565,7 @@ fig.1
 
 
 Here's an example that demonstrates how to use a loop and a conditional statement in JavaScript:
-```
+ ```javascript
 let numbers = [1, 2, 3, 4, 5];
 
 for (let i = 0; i < numbers.length; i++) {
@@ -619,7 +619,7 @@ Object-Oriented Programming (OOP) is a programming paradigm based on the concept
 **Classes**: Classes define the blueprint for objects, specifying the attributes and behavior that objects of that class will have. In JavaScript, classes can be created using class declarations or class expressions, and objects can be created using the `new` operator.
 In JavaScript, classes can be declared using class declarations or class expressions. 
 Here's an example of declaring a class using a class declaration:
-```
+ ```javascript
 class Person {
   constructor(name, age) {
     this.name = name;
@@ -634,7 +634,7 @@ class Person {
 **In this example**, we have defined a class called `Person` with a constructor that takes two parameters: `name` and `age`. The constructor sets the name and age properties of the object.
 
 We have also defined a method called `sayHello` that outputs a message to the console. To create an instance of the Person class, you can use the new operator:
-```
+ ```javascript
 const person = new Person("John Doe", 30);
 person.sayHello();
 ```
@@ -642,7 +642,7 @@ This will create a new instance of the `Person` class and call its `sayHello` me
 
 **Inheritance**: Inheritance allows one class to inherit the properties and methods of another class, allowing you to create new classes that are specialized versions of existing classes. In JavaScript, inheritance is achieved through prototype-based inheritance, where objects can inherit from other objects. 
 To demonstrate inheritance, let's extend the Person class from the previous example and create a new class called Student:
-```class Student extends Person {
+ ```javascriptclass Student extends Person {
   constructor(name, age, major) {
     super(name, age);
     this.major = major;
@@ -656,7 +656,7 @@ To demonstrate inheritance, let's extend the Person class from the previous exam
 **In this example**, the `Student` class extends the `Person` class using the `extends` keyword. This means that the `Student` class will inherit all the properties and methods of the `Person` class. The `Student` class also has its own constructor, which takes an additional parameter major, and its own implementation of the `sayHello` method, which adds the student's major to the message.
 
 To create an instance of the `Student` class, you can use the `new` operator in the same way as with the `Person` class:
-```
+ ```javascript
 const student = new Student("Jane Doe", 25, "Computer Science");
 student.sayHello();
 ```
@@ -665,7 +665,7 @@ This will create a new instance of the `Student` class and call its `sayHello` m
 **Encapsulation**: Encapsulation is a fundamental concept in Object-Oriented Programming (OOP) that refers to the idea of keeping the internal state of an object hidden from the rest of the program, and only exposing a public interface for interacting with the object. Encapsulation is used to promote the separation of concerns and to reduce the coupling between different parts of the program.
 
 In JavaScript, encapsulation can be achieved by using closures and by using the this keyword to access the object's properties and methods. Here's an example that demonstrates encapsulation in JavaScript:
-```
+ ```javascript
 class BankAccount {
   constructor(balance) {
     this._balance = balance;
@@ -701,7 +701,7 @@ This example demonstrates how to use encapsulation in JavaScript to create objec
 **Polymorphism**: Polymorphism is a concept in Object-Oriented Programming (OOP) that refers to the ability of objects to take on multiple forms, such as having multiple implementations of a method for different types of objects. Polymorphism is used to create more flexible and reusable code, by allowing objects to behave in different ways based on their type or the context in which they are used.
 
 In JavaScript, polymorphism can be achieved through function overloading and by using the `instanceof` operator to determine the type of an object. Here's an example that demonstrates polymorphism in JavaScript:
-```
+ ```javascript
 class Shape {
   area() {
     throw new Error("This method must be overridden.");
@@ -734,7 +734,7 @@ class Rectangle extends Shape {
 In this example, the `Shape` class defines an abstract `area` method, which throws an error if it is called directly. The `Circle` and `Rectangle` classes extend the `Shape` class and provide concrete implementations of the `area` method, which calculate the area of a circle and a rectangle, respectively.
 
 To use polymorphism in this example, you can create an array of Shape objects and call the area method on each of them:
-```
+ ```javascript
 const shapes = [new Circle(5), new Rectangle(10, 20)];
 
 for (const shape of shapes) {
