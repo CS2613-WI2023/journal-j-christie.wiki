@@ -552,7 +552,17 @@ JavaScript supports object-oriented programming, and objects are used to store a
 JavaScript arrays are used to store ordered collections of values. Arrays are created using square brackets `[]`, and elements of arrays can be accessed using their index. JavaScript arrays also have a rich set of built-in methods, such as `map`, `filter`, and `reduce`, that allow you to manipulate arrays in a functional style.
 
 ### **Loops and conditionals**
-JavaScript provides several ways to control the flow of your program, including **loops** and **conditionals**. The for loop and the while loop are used to repeat a block of code multiple times, while the if statement and the switch statement are used to conditionally execute code based on the value of an expression.
+JavaScript provides several ways to control the flow of your program, including **loops** and **conditionals**. The for loop and the while loop are used to repeat a block of code multiple times, while the if statement and the switch statement are used to conditionally execute code based on the value of an expression. 
+See figure 1 for a brief overview:
+
+
+
+![fig.1](https://i.stack.imgur.com/PSjYv.png)
+fig.1
+
+
+
+
 
 Here's an example that demonstrates how to use a loop and a conditional statement in JavaScript:
 ```
