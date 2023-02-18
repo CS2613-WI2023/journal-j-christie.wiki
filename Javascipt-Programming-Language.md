@@ -346,6 +346,9 @@ console.log(callFunction(square, 5));  // outputs "25"
 
 **In conclusion**, a function in JavaScript is a block of code that can be executed one or more times, and is used to encapsulate a piece of code that can be reused throughout your program. Functions are declared using the function keyword, and can take parameters, return values, and be assigned to variables or passed as arguments to other functions.
 
+![https://cdn-images-1.medium.com/max/960/0*HGdHJ_sLWK7IlGrw](https://i.pinimg.com/736x/7e/4f/20/7e4f20c249c3182ad9255c706989b461.jpg)
+
+[It really does! Click here to see.](https://developer.chrome.com/docs/devtools/javascript/)
 
 # Syntax and Semantics
 
