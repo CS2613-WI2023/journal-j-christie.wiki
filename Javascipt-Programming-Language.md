@@ -528,6 +528,8 @@ First-class functions in JavaScript allow you to treat functions as values that 
 
 ## Syntax
 
+![https://www.dcrub.com/wp-content/uploads/2020/04/JavaScript-Syntax-768x432.jpg](https://www.dcrub.com/wp-content/uploads/2020/04/JavaScript-Syntax-768x432.jpg)
+
 The syntax of JavaScript is similar to that of other C-style programming languages, and uses a mix of statements, expressions, and operators to define the behavior of the program. 
 For example, the following code defines a simple function that calculates the sum of two numbers:
  ```javascript
