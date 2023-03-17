@@ -1,3 +1,5 @@
+![rlogo][rlogo] 
+
 # **Introduction**
 Racket is a powerful, versatile, and extensible programming language that has its roots in the Lisp family of languages. This wiki is designed to help future students learn, understand, and effectively use Racket in their projects, research, and professional work. Our goal is to provide comprehensive coverage of Racket's **Data Structures**, **Libraries**, **Syntax**, **Semantics**, and **Supported Paradigms** to ensure a well-rounded understanding of the language.
 
@@ -14,6 +16,9 @@ We hope you find this wiki to be a valuable resource as you embark on your journ
 Racket's use of data structures is unique compared to other programming languages because of its emphasis on functional programming and its rich set of data types and libraries. In this section we will discuss some of the the different data structures used by `#lang racket` and `#lang slideshow`, touching briefly on the `2htdp/image`,`2htdp/universe` and `racket/class` libraries.
 
 ## **Racket**:
+
+![code][code]
+
 In `#lang racket`, Racket provides a wide range of data structures, including lists, vectors, sets, hash tables, and graphs, as well as functions for manipulating and transforming these data structures. These data structures and functions are designed to work seamlessly with Racket's functional programming paradigm, allowing developers to write expressive and efficient code that is easy to reason about.
 
 ### **Numbers**
@@ -281,6 +286,9 @@ It's important to note that using `eval` can lead to security risks and performa
 These three operators, `map`, `apply`, and `eval`, showcase Racket's support for functional programming and dynamic code execution. They allow for concise and powerful code that can express complex operations with ease.
 
 ## Slideshow:
+
+![images][images]
+
 In #lang slideshow, Racket provides data structures for working with geometric shapes, such as rectangles, circles, lines, and paths. These data structures can be easily manipulated and transformed using built-in functions and macros, allowing developers to create complex visual presentations with ease. Additionally, #lang slideshow provides a domain-specific language (DSL) for creating visual presentations, which makes it easy to create and customize slideshows with images, text, and other graphics.
 
 ### **Bitmaps**
@@ -483,6 +491,8 @@ By understanding and mastering Racket's syntax and semantics, developers can lev
 
 # **Supported Paradigms**
 
+![hackers][hackers]
+
 ## **Synapse**
 
 Racket is a versatile programming language that supports various programming paradigms, including functional, imperative, object-oriented, logic, metaprogramming, concurrent and parallel, and reactive programming. Its flexibility allows programmers to choose the most suitable paradigm for their specific application or combine multiple paradigms as needed. This section provides an overview of the different programming paradigms supported by Racket and how the language enables their use.
@@ -609,7 +619,8 @@ Racket supports reactive programming through libraries like `frp`, which allows 
 ```
 Here, we use the `frp` library to create a reactive value `x` and define a reactive computation `y` based on `x`. When the value of `x` is updated, the value of `y` is automatically updated as well. This example showcases Racket's support for reactive programming, which enables building applications with reactive data flow and event-driven programming patterns.
 
-# **Under the Hood**
+# **Under the Hood** 
+![underhood][underhood]
 
 ## **Synapse**
 
@@ -808,3 +819,8 @@ For quick refence, here are some key points about the Racket Programming languag
 [The Realm of Racket, by Matthias Felleisen](https://archive.org/details/realmofracketlea0000fell/mode/2up )    *(note, you will need to sign up and "borrow" this book in order to read it)
 
 
+[rlogo]: https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/racket/racket.png "rlogo"
+[underhood]: https://media.giphy.com/media/wyhn6TTkLu5pke0RvT/giphy.gif "under the hood"
+[hackers]: https://media.giphy.com/media/XTAqdwCL2oEus/giphy.gif "hackers"
+[images]: https://media.giphy.com/media/3ohze1JslWBrRxa3Dy/giphy.gif "images"
+[code]: https://media.giphy.com/media/65n8RPEa3r65q/giphy.gif "code"
