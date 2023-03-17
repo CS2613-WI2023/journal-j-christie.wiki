@@ -781,7 +781,7 @@ For quick refence, here are some key points about the Racket Programming languag
 
 **Teaching and learning:** Racket is widely used for teaching programming concepts, especially through the "How to Design Programs" (HtDP) curriculum. DrRacket, its integrated development environment, has been designed with beginners in mind, offering a user-friendly interface and a set of tools for learning and experimentation.
 
-**Dynamic typing: **Racket is a dynamically-typed language, which means that type checking is performed at runtime, rather than at compile time. This allows for greater flexibility and quicker prototyping but can also introduce potential runtime errors.
+**Dynamic typing**: Racket is a dynamically-typed language, which means that type checking is performed at runtime, rather than at compile time. This allows for greater flexibility and quicker prototyping but can also introduce potential runtime errors.
 
 **Interoperability:** Racket provides the Foreign Function Interface (FFI) to call functions written in other languages like C. This allows developers to leverage existing libraries and code, increasing the capabilities of Racket programs.
 
