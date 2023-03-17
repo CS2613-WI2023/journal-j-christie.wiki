@@ -5,7 +5,7 @@ In addition to the core language features, this wiki aims to provide insights in
 
 Racket has a wide range of applications and is used across various industries. It is particularly popular in the fields of education, research, artificial intelligence, and software development. Some common use cases include building [**domain-specific languages**](https://dl.acm.org/doi/pdf/10.1145/2063176.2063195), [**implementing interpreters and compilers**](https://williamjbowman.com/resources/wjb2022-hashlang-x64.pdf), [**creating web applications**](https://plt.cs.northwestern.edu/snapshots/current/pdf-doc/web-server.pdf), and [**designing interactive graphics**](https://docs.racket-lang.org/gui/index.html) and [**games.**](https://docs.racket-lang.org/games/index.html)
 
-Racket was originally developed as a scripting language for the PLT Scheme project at Rice University, which aimed to develop tools and environments for programming language research. Over time, Racket evolved into a general-purpose programming language, and the project was renamed Racket in 2010 to reflect this shift([https://racket-lang.org/new-name.html](https://racket-lang.org/new-name.html)).
+Racket was originally developed as a scripting language for the PLT Scheme project at Rice University, which aimed to develop tools and environments for programming language research. Over time, Racket evolved into a general-purpose programming language, and the project was renamed Racket in 2010 to reflect this shift ([https://racket-lang.org/new-name.html](https://racket-lang.org/new-name.html)).
 
 We hope you find this wiki to be a valuable resource as you embark on your journey to mastering Racket. **Happy learning!**
 
@@ -13,7 +13,65 @@ We hope you find this wiki to be a valuable resource as you embark on your journ
 Racket's use of data structures is unique compared to other programming languages because of its emphasis on functional programming and its rich set of data types and libraries. In this section we will discuss some of the the different data structures used by `#lang racket` and `#lang slideshow`, touching briefly on the `2htdp/image`,`2htdp/universe` and `racket/class` libraries.
 
 ### **Racket**:
-In '#lang racket', Racket provides a wide range of data structures, including lists, vectors, sets, hash tables, and graphs, as well as functions for manipulating and transforming these data structures. These data structures and functions are designed to work seamlessly with Racket's functional programming paradigm, allowing developers to write expressive and efficient code that is easy to reason about.
+In `#lang racket`, Racket provides a wide range of data structures, including lists, vectors, sets, hash tables, and graphs, as well as functions for manipulating and transforming these data structures. These data structures and functions are designed to work seamlessly with Racket's functional programming paradigm, allowing developers to write expressive and efficient code that is easy to reason about.
+
+**Numbers**: Racket supports various types of numeric values, including integers, rational numbers, real numbers, and complex numbers. The language offers a wide range of built-in functions for performing arithmetic, comparison, and other operations on these numeric types, including `+`, `-`, `*', and `/`.
+```python
+; Integer arithmetic
+(+ 3 4) ; => 7
+(- 9 2) ; => 7
+(* 3 4) ; => 12
+(/ 12 4) ; => 3
+
+; Rational numbers
+(define rational-number (/ 3 4)) ; => 3/4
+
+; Real numbers
+(define real-number 3.14)
+
+; Complex numbers
+(define complex-number (make-rectangular 3 4)) ; => 3+4i
+
+; Numeric comparisons
+(< 3 4) ; => #t
+(= 3 4) ; => #f
+(>= 4 4) ; => #t
+
+; Mathematical functions
+(sqrt 9) ; => 3
+(exp 2) ; => 7.38905609893065
+(log 10) ; => 2.302585092994046
+```
+In this example, we demonstrate basic arithmetic with integers and show how to work with other numeric types, such as rational, real, and complex numbers. We also showcase some built-in comparison and mathematical functions that operate on these numeric types.
+
+Racket handles numbers with great flexibility, supporting exact and inexact representations, automatic promotion between numeric types, and extensive numerical functions. This makes Racket suitable for various applications that require numerical computation, from simple calculations to complex scientific simulations.
+
+**Strings**: Racket provides built-in support for strings, which are sequences of characters. Strings are a fundamental data type in Racket and can be created using double quotes. Strings can be manipulated using various built-in functions, such as `string-append`, `string-length`, `substring`, and `string-ref`.
+```python
+; Creating a string
+(define my-string "Hello, Racket!")
+
+; Concatenating strings using string-append
+(define greeting "Hello")
+(define name "Racket")
+(string-append greeting ", " name "!") ; => "Hello, Racket!"
+
+; Getting the length of a string using string-length
+(string-length my-string) ; => 13
+
+; Extracting a substring using substring
+(substring my-string 0 5) ; => "Hello"
+
+; Accessing a character in a string using string-ref
+(string-ref my-string 0) ; => #\H
+
+; Replacing a character in a string
+(string-set! my-string 7 #\W) ; => "Hello, Wacket!"
+```
+In this example, we create a string `my-string` and demonstrate various built-in functions for string manipulation. We show how to concatenate strings using `string-append`, get the length of a string using `string-length`, extract a substring using `substring`, and access a specific character using `string-ref`. Finally, we demonstrate how to replace a character in a string using `string-set!`.
+
+Racket's comprehensive string support makes it easy to work with text data in various applications, from simple text processing to more complex natural language processing tasks.
+
 
 **Classes**: Racket's class system provides an object-oriented programming (OOP) approach to structuring code. Classes can be defined using the class form, and objects can be created using the new operator. Classes can have fields and methods, which can be accessed and called using the send function.
 
