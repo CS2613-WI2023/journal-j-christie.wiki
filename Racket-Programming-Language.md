@@ -1,7 +1,7 @@
 # **Introduction**
 Racket is a powerful, versatile, and extensible programming language that has its roots in the Lisp family of languages. This wiki is designed to help future students learn, understand, and effectively use Racket in their projects, research, and professional work. Our goal is to provide comprehensive coverage of Racket's **Data Structures**, **Libraries**, **Syntax**, **Semantics**, and **Supported Paradigms** to ensure a well-rounded understanding of the language.
 
-In addition to the core language features, this wiki aims to provide insights into how Racket operates **"Under the Hood"**. Topics covered include **Interpretation and Compilation**, **Memory Management**, **Interfacing with Other Languages**, and **Interoperability with Other Languages**. Understanding these aspects of Racket will not only help you write more efficient and maintainable code but also deepen your appreciation for the language's design and architecture.
+In addition to the core language features, this wiki aims to provide insights into how Racket operates **"Under the Hood"**. Topics covered include **Interpretation and Compilation**, **Memory Management**, **Interfacing with Other Languages**, **Interoperability with Other Languages**, **Racket's Macro System**,  **Runtime System** and **Standard Library**. Understanding these aspects of Racket will not only help you write more efficient and maintainable code but also deepen your appreciation for the language's design and architecture.
 
 Racket has a wide range of applications and is used across various industries. It is particularly popular in the fields of education, research, artificial intelligence, and software development. Some common use cases include building [**domain-specific languages**](https://dl.acm.org/doi/pdf/10.1145/2063176.2063195), [**implementing interpreters and compilers**](https://williamjbowman.com/resources/wjb2022-hashlang-x64.pdf), [**creating web applications**](https://plt.cs.northwestern.edu/snapshots/current/pdf-doc/web-server.pdf), and [**designing interactive graphics**](https://docs.racket-lang.org/gui/index.html) and [**games.**](https://docs.racket-lang.org/games/index.html)
 
@@ -608,3 +608,39 @@ Racket supports reactive programming through libraries like `frp`, which allows 
 
 ```
 Here, we use the `frp` library to create a reactive value `x` and define a reactive computation `y` based on `x`. When the value of `x` is updated, the value of `y` is automatically updated as well. This example showcases Racket's support for reactive programming, which enables building applications with reactive data flow and event-driven programming patterns.
+
+# **Under the Hood**
+
+## **Synapse**
+
+
+
+## **Interpretation and Compilation**
+
+
+
+## **Memory Management**
+
+
+
+## **Interfacing with Other Languages**
+
+
+
+## **Interoperability with Other Languages**
+
+
+
+## **Racket's Macro System**
+
+
+
+## **Runtime System**
+
+
+
+## **Standard Library**
+
+
+
+
