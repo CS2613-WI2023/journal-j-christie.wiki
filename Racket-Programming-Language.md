@@ -10,6 +10,7 @@ Racket was originally developed as a scripting language for the PLT Scheme proje
 We hope you find this wiki to be a valuable resource as you embark on your journey to mastering Racket. **Happy learning!**
 
 # **Data Structures and Libraries**
+## **Synapse**:
 Racket's use of data structures is unique compared to other programming languages because of its emphasis on functional programming and its rich set of data types and libraries. In this section we will discuss some of the the different data structures used by `#lang racket` and `#lang slideshow`, touching briefly on the `2htdp/image`,`2htdp/universe` and `racket/class` libraries.
 
 ## **Racket**:
