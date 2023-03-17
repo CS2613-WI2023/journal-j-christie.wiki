@@ -245,6 +245,41 @@ Racket's set data structure is an unordered collection of unique values. Sets ca
 ```
 In this example, we create two sets my-set and another-set. We demonstrate how to check for membership in a set using set-member? and how to add and remove elements from a set using set-add and set-remove, respectively. We then show how to compute the union, intersection, and difference of two sets using set-union, set-intersect, and set-subtract, respectively.
 
+### **Racket Operators of Note**
+In Racket, `map`, `apply`, and `eval` are essential higher-order functions and operators that enable powerful functional programming techniques.
+
+**map**
+
+`map` is a higher-order function that takes a function and one or more lists as arguments. It applies the given function to each element of the input lists in parallel and returns a new list with the results.
+```python
+(define (square x) (* x x))
+
+(map square '(1 2 3 4)) ; => '(1 4 9 16)
+```
+In this example, we define a `square` function and use `map` to apply it to each element of a list.
+
+**apply**
+
+`apply` is a higher-order function that takes a function and a list of arguments. It applies the given function to the arguments in the list, effectively "spreading" the list into individual arguments.
+```python
+(define (sum x y z) (+ x y z))
+
+(apply sum '(1 2 3)) ; => 6
+```
+Here, we define a `sum` function and use `apply` to call it with the arguments provided in a list.
+
+**eval**
+
+`eval` is a special function that takes a Racket expression, usually represented as a list, and evaluates it as code. This allows for dynamic code generation and execution.
+```python
+(eval '(+ 1 2 3)) ; => 6
+```
+In this example, we use `eval` to evaluate a simple addition expression.
+
+It's important to note that using `eval` can lead to security risks and performance issues if not used carefully. It's often better to use other, safer alternatives when available.
+
+These three operators, `map`, `apply`, and `eval`, showcase Racket's support for functional programming and dynamic code execution. They allow for concise and powerful code that can express complex operations with ease.
+
 ## Slideshow:
 In #lang slideshow, Racket provides data structures for working with geometric shapes, such as rectangles, circles, lines, and paths. These data structures can be easily manipulated and transformed using built-in functions and macros, allowing developers to create complex visual presentations with ease. Additionally, #lang slideshow provides a domain-specific language (DSL) for creating visual presentations, which makes it easy to create and customize slideshows with images, text, and other graphics.
 
@@ -415,7 +450,8 @@ Racket follows the lexical scoping rules, which determine the visibility and lif
 ### **First-class Functions**
 Functions in Racket are first-class citizens, meaning they can be passed as arguments, returned from other functions, and assigned to variables. This feature enables powerful functional programming techniques, such as higher-order functions and currying. To find more information on Racket's use of functions please refer to the subsection on **Functions** found in the **Data Structures and Libraries** section of this wiki. 
 
-### **Macros**: Racket supports macros, which allow developers to extend the language's syntax and create custom constructs. Macros are a powerful tool for code generation, abstraction, and creating domain-specific languages.
+### **Macros**
+Racket supports macros, which allow developers to extend the language's syntax and create custom constructs. Macros are a powerful tool for code generation, abstraction, and creating domain-specific languages.
 ```python
 (define-syntax-rule (define-constant name value)
   (define name (let-syntax ([_ (syntax-rules () [(x) value])]) _)))
