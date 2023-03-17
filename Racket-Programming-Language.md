@@ -649,7 +649,7 @@ Racket also provides support for soft, weak, and ephemeron references, which off
 
 In addition to automatic memory management, Racket allows you to control memory usage and garbage collection behavior using various parameters and settings. You can tune the garbage collector's performance, trigger manual garbage collection, and monitor memory usage using Racket's built-in functions and libraries.
 
-To learn more about Racket's memory management, you can consult the Racket documentation, particularly the sections on garbage collection ([https://docs.racket-lang.org/reference/garbage-collection.html](https://docs.racket-lang.org/reference/garbage-collection.html)) and memory management ([https://docs.racket-lang.org/reference/memory.html](https://docs.racket-lang.org/reference/memory.html)).
+To learn more about Racket's memory management, you can consult the Racket documentation, particularly the sections on garbage collection ([https://docs.racket-lang.org/reference/garbagecollection.html](https://docs.racket-lang.org/reference/garbagecollection.html)) and memory management ([https://docs.racket-lang.org/reference/memory.html](https://docs.racket-lang.org/reference/memory.html)).
 
 
 ## **Interfacing with Other Languages**
@@ -705,7 +705,7 @@ Racket features a hygienic macro system, which ensures that macros do not introd
 
 ##
 
-To learn more about Racket's macro system, consult the Racket documentation on macros ([https://docs.racket-lang.org/reference/macros.html](https://docs.racket-lang.org/reference/macros.html)) and the Racket Guide's chapter on creating languages with macros ([https://docs.racket-lang.org/guide/macros.html](https://docs.racket-lang.org/guide/macros.html)). These resources offer in-depth explanations, examples, and best practices for using Racket macros effectively.
+To learn more about Racket's macro system, consult the Racket documentation on macros ([https://docs.racket-lang.org/reference/Macros.html](https://docs.racket-lang.org/reference/Macros.html)) and the Racket Guide's chapter on creating languages with macros ([https://docs.racket-lang.org/guide/macros.html](https://docs.racket-lang.org/guide/macros.html)). These resources offer in-depth explanations, examples, and best practices for using Racket macros effectively.
 
 ## **Runtime System**
 
