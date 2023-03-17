@@ -748,8 +748,63 @@ In addition to the standard library, Racket has a growing ecosystem of third-par
 
 To explore Racket's standard library further, consult the Racket documentation ([https://docs.racket-lang.org/](https://docs.racket-lang.org/)), which provides an extensive overview of the available modules, functions, and data structures. The documentation also includes examples and tutorials to help you get started with using the standard library in your Racket programs.
 
+# **Conclusion**
 
+In conclusion, Racket is a versatile and powerful programming language that has much to offer for developers, educators, and researchers alike. As a descendant of the Lisp family, Racket inherits a rich history and a solid foundation, which is reflected in its strong emphasis on functional programming, extensibility, and macros.
 
+Racket's unique pedagogical approach has made it a popular choice for teaching computer science and programming concepts, as demonstrated by the widespread use of the "How to Design Programs" curriculum. Additionally, its extensive libraries, packages, and tools contribute to an efficient and user-friendly programming environment that fosters creativity, experimentation, and learning.
 
+Over the years, Racket has evolved to support a wide range of applications, including web development, scripting, systems programming, and even domain-specific languages. The language's modular and flexible nature allows developers to easily tailor Racket to suit their particular needs, making it an invaluable tool for tackling complex problems.
+
+As the Racket community continues to grow, so does its ecosystem of resources and support. With an active community and ongoing development, Racket is well-positioned to remain a relevant and valuable programming language for years to come. Embracing the philosophy of "batteries included, but replaceable," Racket empowers its users with the ability to develop powerful, expressive, and efficient programs in a wide array of domains, all while enjoying the benefits of a supportive and innovative community.
+
+## **Key Points**
+
+For quick refence, here are some key points about the Racket Programming language that should be considered when choosing whether or not to use Racket when implementing your next software solution.
+
+**Parentheses and prefix notation:** Racket, like other Lisp family languages, uses parentheses to denote function calls and expressions. This syntax, combined with prefix notation, might seem unfamiliar at first but offers great readability and consistency once you get used to it.
+
+**Functional programming:** Racket emphasizes functional programming, which encourages the use of pure functions and discourages mutable state. This approach can lead to more modular, maintainable, and easier-to-understand code.
+
+**Macros:** One of Racket's key strengths is its macro system, which allows developers to create new syntactic constructs and extend the language. Macros can be used to implement domain-specific languages or enhance the expressiveness of Racket code.
+
+**Teaching and learning:** Racket is widely used for teaching programming concepts, especially through the "How to Design Programs" (HtDP) curriculum. DrRacket, its integrated development environment, has been designed with beginners in mind, offering a user-friendly interface and a set of tools for learning and experimentation.
+
+**Dynamic typing: **Racket is a dynamically-typed language, which means that type checking is performed at runtime, rather than at compile time. This allows for greater flexibility and quicker prototyping but can also introduce potential runtime errors.
+
+**Interoperability:** Racket provides the Foreign Function Interface (FFI) to call functions written in other languages like C. This allows developers to leverage existing libraries and code, increasing the capabilities of Racket programs.
+
+**Concurrency and parallelism:** Racket includes support for lightweight threads and parallelism, which can help developers write concurrent or parallel code more easily. Racket's concurrency model is based on message passing and avoids shared memory, which helps minimize potential issues related to concurrent programming.
+
+**Community and resources:** Racket has an active, welcoming community, which is an invaluable resource for learning and support. The Racket community contributes to the development of libraries, packages, and tools, which are available through the package manager.
+
+**Ecosystem:** Racket boasts a rich ecosystem of libraries and packages, covering a variety of domains, such as web development, graphics, databases, and more. This extensive ecosystem allows developers to leverage existing solutions and focus on the unique aspects of their projects.
+
+**Research and experimentation:** Racket's flexible and extensible nature makes it a popular choice for research and experimentation in programming languages, compilers, and software engineering. Its features encourage exploration and innovation, enabling researchers to push the boundaries of programming languages and tools.
+
+## 
+**I hope you enjoyed my wiki!**
+
+**-Justin**
+
+## 
+
+# **Useful References:**
+
+[Racket Guide](https://docs.racket-lang.org/guide/index.html)
+
+[Racket References](https://docs.racket-lang.org/reference/index.html)
+
+[Racket on Github](https://github.com/racket/racket)
+
+[PLT (Northeastern): Publications](https://www2.ccs.neu.edu/racket/pubs/)
+
+[Racket on Stackoverflow](https://stackoverflow.com/questions/tagged/racket)
+
+[Racket on Discord](https://discord.com/invite/6Zq8UJk)
+
+[Beautiful Racket, by Matthew Butterick](https://beautifulracket.com/)
+
+[The Realm of Racket, by Matthias Felleisen](https://archive.org/details/realmofracketlea0000fell/mode/2up )    *(note, you will need to sign up and "borrow" this book in order to read it)
 
 
