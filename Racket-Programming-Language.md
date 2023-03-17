@@ -15,7 +15,7 @@ We hope you find this wiki to be a valuable resource as you embark on your journ
 ## **Synapse**:
 Racket's use of data structures is unique compared to other programming languages because of its emphasis on functional programming and its rich set of data types and libraries. In this section we will discuss some of the the different data structures used by `#lang racket` and `#lang slideshow`, touching briefly on the `2htdp/image`,`2htdp/universe` and `racket/class` libraries.
 
-## **Racket**:
+## **Racket**
 
 ![code][code]
 
@@ -285,7 +285,7 @@ It's important to note that using `eval` can lead to security risks and performa
 
 These three operators, `map`, `apply`, and `eval`, showcase Racket's support for functional programming and dynamic code execution. They allow for concise and powerful code that can express complex operations with ease.
 
-## Slideshow:
+## Slideshow
 
 ![images][images]
 
