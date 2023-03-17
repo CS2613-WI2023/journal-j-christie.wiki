@@ -818,6 +818,7 @@ For quick refence, here are some key points about the Racket Programming languag
 
 [The Realm of Racket, by Matthias Felleisen](https://archive.org/details/realmofracketlea0000fell/mode/2up )    *(note, you will need to sign up and "borrow" this book in order to read it)
 
+[Dr. Racket Online IDE](https://onecompiler.com/racket)
 
 
 [rlogo]: https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/racket/racket.png "rlogo"
