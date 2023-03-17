@@ -1,1 +1,261 @@
--init-
+# **Introduction**
+Racket is a powerful, versatile, and extensible programming language that has its roots in the Lisp family of languages. This wiki is designed to help future students learn, understand, and effectively use Racket in their projects, research, and professional work. Our goal is to provide comprehensive coverage of Racket's **Data Structures**, **Libraries**, **Syntax**, **Semantics**, and **Supported Paradigms** to ensure a well-rounded understanding of the language.
+
+In addition to the core language features, this wiki aims to provide insights into how Racket operates **"Under the Hood"**. Topics covered include **Interpretation and Compilation**, **Memory Management**, **Interfacing with Other Languages**, and **Interoperability with Other Languages**. Understanding these aspects of Racket will not only help you write more efficient and maintainable code but also deepen your appreciation for the language's design and architecture.
+
+Racket has a wide range of applications and is used across various industries. It is particularly popular in the fields of education, research, artificial intelligence, and software development. Some common use cases include building [**domain-specific languages**](https://dl.acm.org/doi/pdf/10.1145/2063176.2063195), [**implementing interpreters and compilers**](https://williamjbowman.com/resources/wjb2022-hashlang-x64.pdf), [**creating web applications**](https://plt.cs.northwestern.edu/snapshots/current/pdf-doc/web-server.pdf), and [**designing interactive graphics**](https://docs.racket-lang.org/gui/index.html) and [**games.**](https://docs.racket-lang.org/games/index.html)
+
+Racket was originally developed as a scripting language for the PLT Scheme project at Rice University, which aimed to develop tools and environments for programming language research. Over time, Racket evolved into a general-purpose programming language, and the project was renamed Racket in 2010 to reflect this shift([https://racket-lang.org/new-name.html](https://racket-lang.org/new-name.html)).
+
+We hope you find this wiki to be a valuable resource as you embark on your journey to mastering Racket. **Happy learning!**
+
+## **Data Structures and Libraries**
+Racket's use of data structures is unique compared to other programming languages because of its emphasis on functional programming and its rich set of data types and libraries. In this section we will discuss some of the the different data structures used by `#lang racket` and `#lang slideshow`, touching briefly on the `2htdp/image`,`2htdp/universe` and `racket/class` libraries.
+
+### **Racket**:
+In '#lang racket', Racket provides a wide range of data structures, including lists, vectors, sets, hash tables, and graphs, as well as functions for manipulating and transforming these data structures. These data structures and functions are designed to work seamlessly with Racket's functional programming paradigm, allowing developers to write expressive and efficient code that is easy to reason about.
+
+**Classes**: Racket's class system provides an object-oriented programming (OOP) approach to structuring code. Classes can be defined using the class form, and objects can be created using the new operator. Classes can have fields and methods, which can be accessed and called using the send function.
+
+```python
+
+#lang racket
+
+; Defining a simple class with a field and a method
+(define my-class
+  (class object%
+    (init-field [value 0])
+    (define/public (get-value) value)
+    (define/public (set-value new-value)
+      (set! value new-value))))
+
+; Creating an object of the class
+(define my-object (new my-class [value 42]))
+
+; Accessing the object's field using a getter method
+(send my-object get-value) ; => 42
+
+; Setting the object's field using a setter method
+(send my-object set-value 84)
+(send my-object get-value) ; => 84
+```
+In this example, we define a class `my-class` with an `init-field` named `value`, which has a default value of 0. We also define two public methods, `get-value` and `set-value`. The `get-value` method returns the current value of the `value` field, while the `set-value` method sets the `value` field to a new value.
+
+Next, we create an object `my-object` using the `new` operator, initializing the `value` field to 42. We then demonstrate how to access and modify the object's field using the `get-value` and `set-value` methods with the `send` function.
+
+**Functions**:
+In Racket, functions are first-class values, which means that they can be treated like any other value, such as a number or a string. This is a fundamental feature of functional programming, and it allows for more expressive and flexible code.
+
+Here are some ways in which Racket uses first-class functions:
+
+Functions can be passed as arguments to other functions. This allows for functions to be more modular and reusable. For example, the built-in `map` function in Racket takes a function and a list as arguments, applies the function to each element of the list, and returns a new list containing the results. This means that you can use any function that takes one argument, such as `add1` or `sqr`, with `map` without having to modify the map function itself.
+
+```python
+(map add1 '(1 2 3)) ; => (2 3 4)
+(map sqr '(1 2 3))  ; => (1 4 9)
+```
+
+Functions can be returned as values from other functions.
+This allows for functions to be used as factories that generate other functions on the fly. For example, you can define a function that returns a function that multiplies its argument by a given factor:
+
+```python
+(define (make-multiplier factor)
+  (lambda (x) (* x factor)))
+
+(define double (make-multiplier 2))
+(define triple (make-multiplier 3))
+
+(double 5) ; => 10
+(triple 5) ; => 15
+```
+In this example, the `make-multiplier` function returns a new function that multiplies its argument by the `factor` parameter. The `double` and `triple` functions are created by calling `make-multiplier` with different factors.
+
+Functions can be stored in data structures.
+This allows for functions to be used as values in a more general way, and enables the creation of more complex data structures. For example, you can define a list of functions and apply them to a value using map:
+
+```python
+(define functions (list add1 sqr))
+(map (lambda (f) (f 5)) functions) ; => (6 25)
+```
+In this example, the functions list contains two functions, add1 and sqr. The map function applies each function in the list to the value 5 and returns a new list containing the results.
+
+**Lists**: Racket's built-in list data structure is a linked list of values. Lists are a fundamental data structure in Racket, and they can be created using the `cons` operator. Lists can be manipulated using various built-in functions, such as `cons`, `car`, `cdr`, `map`, and `filter`.
+
+```python
+; Creating a list using cons
+(define my-list (cons 1 (cons 2 (cons 3 empty))))
+; Equivalent to: (define my-list (list 1 2 3))
+
+; Accessing the first element (head) of the list using car
+(car my-list) ; => 1
+
+; Accessing the rest (tail) of the list using cdr
+(cdr my-list) ; => (2 3)
+
+; Mapping a function over the list using map
+(map add1 my-list) ; => (2 3 4)
+
+; Filtering the list using filter
+(filter (lambda (x) (> x 1)) my-list) ; => (2 3)
+
+; Combining map and filter
+(map add1 (filter (lambda (x) (> x 1)) my-list)) ; => (3 4)
+```
+In this example, we create a list `my-list` using the `cons` operator. We then demonstrate how to access the head and tail of the list using `car` and `cdr`. We also show how to use the `map` function to apply a function (`add1`) to each element of the list, and how to use the `filter` function to select elements that meet a certain condition (in this case, elements greater than 1). Finally, we combine `map` and `filter` to both select and transform elements in the list.
+
+**Vectors**: Vectors are an ordered collection of elements, similar to arrays. Unlike lists, vectors are indexed by integers, and their elements can be accessed in constant time. Vectors can be created using the vector operator and manipulated using various built-in functions, such as vector-ref and vector-map.
+```python
+; Creating a vector using the vector operator
+(define my-vector (vector 1 2 3))
+
+; Accessing an element of the vector using vector-ref
+(vector-ref my-vector 1) ; => 2
+
+; Updating an element of the vector using vector-set!
+(define my-updated-vector (vector-copy my-vector))
+(vector-set! my-updated-vector 1 42)
+my-updated-vector ; => #(1 42 3)
+
+; Mapping a function over the vector using vector-map
+(vector-map add1 my-vector) ; => #(2 3 4)
+
+; Accessing the length of the vector using vector-length
+(vector-length my-vector) ; => 3
+
+; Creating a vector of a specific size and initializing it with a value
+(define my-initialized-vector (make-vector 5 0))
+; my-initialized-vector => #(0 0 0 0 0)
+```
+In this example, we create a vector `my-vector` using the `vector` operator. We then demonstrate how to access and update elements of the vector using `vector-ref` and `vector-set!`. We also show how to use the `vector-map` function to apply a function (`add1`) to each element of the vector, and how to get the length of the vector using `vector-length`. Finally, we demonstrate how to create a vector of a specific size and initialize it with a default value using `make-vector`.
+
+**Hash Tables**: Hash tables are a data structure that allows developers to associate keys with values. They are useful for implementing dictionaries and other key-value data structures. Racket's built-in hash table implementation provides functions for inserting, retrieving, and deleting key-value pairs.
+```python
+; Creating a hash table
+(define my-hash-table (make-hash))
+
+; Inserting key-value pairs into the hash table
+(hash-set! my-hash-table "key1" "value1")
+(hash-set! my-hash-table "key2" "value2")
+
+; Retrieving a value by key from the hash table
+(hash-ref my-hash-table "key1") ; => "value1"
+
+; Checking if a key exists in the hash table
+(hash-has-key? my-hash-table "key2") ; => #t
+
+; Deleting a key-value pair from the hash table
+(hash-remove! my-hash-table "key2")
+
+; Iterating over the hash table using hash-for-each
+(hash-for-each my-hash-table (lambda (key value)
+                                (printf "Key: ~a, Value: ~a\n" key value)))
+```
+In this example, we create a hash table `my-hash-table`. We then demonstrate how to insert key-value pairs into the hash table using `hash-set!`. We show how to retrieve a value by key using `hash-ref` and how to check if a key exists in the hash table using `hash-has-key?`. We also demonstrate how to delete a key-value pair from the hash table using `hash-remove!`. Finally, we show how to iterate over the hash table and perform an action for each key-value pair using `hash-for-each`.
+
+**Sets**: Racket's set data structure is an unordered collection of unique values. Sets can be created using the `set` operator and manipulated using various built-in functions, such as `set-union` and `set-intersect`.
+```python
+; Creating sets
+(define my-set (set 1 2 3))
+(define another-set (set 2 3 4))
+
+; Checking membership in a set using set-member?
+(set-member? my-set 1) ; => #t
+(set-member? my-set 4) ; => #f
+
+; Adding an element to a set using set-add
+(set-add my-set 4) ; => (set 1 2 3 4)
+
+; Removing an element from a set using set-remove
+(set-remove my-set 3) ; => (set 1 2)
+
+; Computing the union of two sets using set-union
+(set-union my-set another-set) ; => (set 1 2 3 4)
+
+; Computing the intersection of two sets using set-intersect
+(set-intersect my-set another-set) ; => (set 2 3)
+
+; Computing the difference of two sets using set-subtract
+(set-subtract my-set another-set) ; => (set 1)
+```
+In this example, we create two sets my-set and another-set. We demonstrate how to check for membership in a set using set-member? and how to add and remove elements from a set using set-add and set-remove, respectively. We then show how to compute the union, intersection, and difference of two sets using set-union, set-intersect, and set-subtract, respectively.
+
+### Slideshow:
+In #lang slideshow, Racket provides data structures for working with geometric shapes, such as rectangles, circles, lines, and paths. These data structures can be easily manipulated and transformed using built-in functions and macros, allowing developers to create complex visual presentations with ease. Additionally, #lang slideshow provides a domain-specific language (DSL) for creating visual presentations, which makes it easy to create and customize slideshows with images, text, and other graphics.
+
+**Bitmaps**: A bitmap is a rectangular array of pixels, where each pixel can be colored in a specific way. In Racket, bitmaps can be created using the `make-bitmap` function and manipulated using various built-in functions, such as `bitmap-set-pixel` and `bitmap-copy`. For the purposes of this wiki we will not elaborate too much on the low-level manipulation of bitmaps so much as the high-level abstract manipulation of images. 
+For example, you can load a bitmap image from a file and display it using the 2htdp/image library:
+```python
+#lang racket
+
+(require 2htdp/image)
+
+; Loading a bitmap image from a file
+(define my-image (bitmap "path/to/image-file.png"))
+
+; Displaying the image
+(place-image my-image 0 0 (empty-scene 100 100))
+```
+In this example, we first import the `2htdp/image` library. Then, we load a bitmap image from a file using the `bitmap` function. Finally, we display the image using the `place-image` function, which places the image on an `empty-scene` with a specified width and height.
+
+While the `2htdp/image` library does not directly offer low-level bitmap manipulation functions like `bitmap-set-pixel!` or `bitmap-ref`, it provides a wide range of high-level functions for creating and manipulating images, such as `overlay`, `rotate`, and `scale`. These functions can be used to create and manipulate bitmap images indirectly.
+
+It should be noted that in order to display an image on a scene and make it visible to the user, you need to place the image on a scene and then display the scene using the appropriate display function or a graphical canvas. In Racket, you can use the `2htdp/universe` library for creating and displaying interactive graphical scenes.
+
+Here's an example of creating a scene with an image and displaying it using 2htdp/universe and 2htdp/image libraries:
+``` python
+#lang racket
+(require 2htdp/universe)
+(require 2htdp/image)
+
+; Create an image (a solid red circle)
+(define my-image (circle 50 "solid" "red"))
+
+; Create a scene (a blank 200x200 scene)
+(define my-scene (empty-scene 200 200))
+
+; Place the image on the scene at coordinates (100, 100)
+(define my-scene-with-image (place-image my-image 100 100 my-scene))
+
+; Define the main function to display the scene with the image
+(define (main scene)
+  (big-bang scene
+            [to-draw identity]
+            [stop-when (lambda (x) #f)]))
+
+; Start the main function with the scene containing the image
+(main my-scene-with-image)
+```
+In this example, we create a red circle image using `circle`, create a blank scene using `empty-scene`, and place the image on the scene using `place-image`. We then define a `main` function that displays the scene using the `big-bang` function from the `2htdp/universe` library. Finally, we start the `main` function with the scene containing the image, which displays the scene to the user.
+
+**Pict**: A pict is an abstract data type in Racket that represents a 2D image or graphic. Picts can be created using various built-in functions, such as `circle`, `rectangle`, and `text`. Picts can be combined using various composition functions, such as beside and above, to create more complex images. Key functions for manipulating picts include `pict->bitmap`, `hc-append`, and `translate`.
+```python
+#lang racket
+(require 2htdp/image)
+
+; Creating picts using built-in functions
+(define circle-pict (circle 20 "solid" "red"))
+(define rectangle-pict (rectangle 40 20 "solid" "blue"))
+
+; Converting a pict to a bitmap using pict->bitmap
+(define circle-bitmap (pict->bitmap circle-pict))
+
+; Combining picts horizontally using hc-append
+(define combined-picts (hc-append circle-pict rectangle-pict))
+
+; Translating a pict (moving it) using translate
+(define translated-circle (translate circle-pict 10 10))
+
+; Display the resulting picts
+(circle-pict)
+(rectangle-pict)
+(circle-bitmap)
+(combined-picts)
+(translated-circle)
+```
+In this example, we create a circle pict and a rectangle pict using the circle and rectangle functions. We then convert the circle pict to a bitmap using the pict->bitmap function. Next, we combine the circle and rectangle picts horizontally using the hc-append function. We also demonstrate how to translate (move) a pict using the translate function. Finally, we display the resulting picts to show the effects of the various operations.
+
+Note that the picts will be displayed in the REPL(Read-Eval-Print Loop) when running this code. To display them in a graphical window, you can use the `2htdp/universe` library, as shown in the example found in the **Bitmap** subsection of this wiki. In layman's terms the REPL is the console window shown in the Dr. Racket IDE.
+
+**Canvas**: A canvas is a 2D drawing surface in Racket that can be used to create interactive graphics or animations. Canvases can be created using the `make-canvas` function and manipulated using various built-in functions, such as `canvas-draw-line` and `canvas-draw-text`. This wiki will not explore the canvas very deeply as is is included in '#lang racket/gui'. Which we **do not** cover. For more information I would suggest visiting the Racket documents page found [**here**](https://docs.racket-lang.org/gui/canvas_.html).
+
+**Image Libraries**: Racket also provides support for working with external image libraries, such as the [**ImageMagic**](https://imagemagick.org/) library. These libraries provide additional functionality for manipulating and transforming images in various ways.
