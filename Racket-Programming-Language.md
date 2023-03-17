@@ -822,5 +822,5 @@ For quick refence, here are some key points about the Racket Programming languag
 [rlogo]: https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/racket/racket.png "rlogo"
 [underhood]: https://media.giphy.com/media/wyhn6TTkLu5pke0RvT/giphy.gif "under the hood"
 [hackers]: https://media.giphy.com/media/XTAqdwCL2oEus/giphy.gif "hackers"
-[images]: https://media.giphy.com/media/3ohze1JslWBrRxa3Dy/giphy.gif "images"
+[images]: https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExODVkNDM3N2U0ZDQwNWRmNTkyOTg0NzRmMmY0NmFkN2Q5MjJmYzg5ZSZjdD1n/8PWAME10lhUti/giphy.gif "images" 
 [code]: https://media.giphy.com/media/65n8RPEa3r65q/giphy.gif "code"
