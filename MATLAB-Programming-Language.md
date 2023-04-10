@@ -159,6 +159,17 @@ mean_values = mean(A, 1);
 
 MATLAB's standard libraries include essential functions for mathematics, linear algebra, statistics, optimization, signal processing, and more.
 
+
+
+**Pros:**
+
+Extensive functionality for various domains
+Consistent and reliable interfaces
+
+**Cons:**
+
+Can be overwhelming due to the sheer number of functions
+
 ### Here are some of the most common math operations that come with the standard library:
 
 **Matrix multiplication**: Perform matrix multiplication using the * operator, e.g., `C = A * B`.
@@ -178,15 +189,6 @@ MATLAB's standard libraries include essential functions for mathematics, linear 
 **Fourier Transform**: Compute the discrete Fourier transform of a vector or matrix using the fft() function, e.g., `Y = fft(X)`.
 
 **Numerical integration**: Perform numerical integration using functions like trapz() for trapezoidal integration or quad() for adaptive quadrature, e.g., `area = trapz(x, y)`.
-
-**Pros:**
-
-Extensive functionality for various domains
-Consistent and reliable interfaces
-
-**Cons:**
-
-Can be overwhelming due to the sheer number of functions
 
 ## Specialized libraries
 
@@ -273,6 +275,7 @@ disp(c); % Display the result
 ```
 
 **For more information on the basic syntax of MATLAB please see this link:**
+
 [https://www.mathworks.com/help/matlab/matlab_prog/matlab-syntax.html](https://www.mathworks.com/help/matlab/matlab_prog/matlab-syntax.html)
 
 ### Variables and assignment
@@ -296,11 +299,38 @@ x = 42;
 y = 'Hello, World!';
 z = [1, 2, 3];
 ```
-If you would like to learn more about assigning values to variables please see this linke:
+**If you would like to learn more about assigning values to variables please see this link:**
 
 [https://www.mathworks.com/help/matlab/matlab_prog/assign-values-to-variables.html](https://www.mathworks.com/help/matlab/matlab_prog/assign-values-to-variables.html)
 
 ### Operators
+MATLAB supports a wide range of operators, including arithmetic, relational, logical, and bitwise operators, as well as specialized operators for array and matrix operations.
+
+**Pros:**
+
+Comprehensive set of operators
+Intuitive syntax
+
+**Cons:**
+
+Differentiating between element-wise and matrix operators can be confusing
+
+**Example:**
+
+```MATLAB
+% Operators in MATLAB
+a = 10;
+b = 2;
+
+c = a * b; % Multiplication
+d = a / b; % Division
+e = a ^ b; % Exponentiation
+f = a > b; % Relational operator (greater than)
+```
+
+**If you would like to learn more about the operators used by MATLAB please see this link:**
+
+[https://www.mathworks.com/help/matlab/matlab_prog/matlab-operators-and-special-characters.html](https://www.mathworks.com/help/matlab/matlab_prog/matlab-operators-and-special-characters.html)
 
 ### Control structures (loops, conditionals)
 
