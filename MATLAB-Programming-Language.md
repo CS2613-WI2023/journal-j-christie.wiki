@@ -869,14 +869,91 @@ end
 
 # Under the Hood
 ## Synapse
-## Scripting vs. programming
-## Interpreted vs. compiled code
+
+
+## Scripting
+MATLAB is often referred to as a scripting language due to its ease of use and interpreted nature. Scripting languages typically emphasize simplicity and are best suited for automating tasks and data manipulation. On the other hand, programming languages are more powerful and versatile, designed for creating complex software applications.
+
+**Pros:**
+
+Easy to learn and use for beginners
+Quick development and prototyping
+
+**Cons:**
+
+Limited in power and versatility compared to full-fledged programming languages
+May not be ideal for large-scale software development
+
+**For more information, please see here:**
+
+[https://www.mathworks.com/help/matlab/matlab_prog/scripts-and-functions.html](https://www.mathworks.com/help/matlab/matlab_prog/scripts-and-functions.html)
+
+## Interpreted
+MATLAB is an interpreted language, which means that the code is executed line-by-line and does not require a separate compilation step. Interpreted languages generally offer faster development cycles and better debugging capabilities, while compiled languages usually provide better performance.
+
+**Pros:**
+
+Faster development cycles
+Easier debugging
+
+**Cons:**
+
+Slower performance compared to compiled languages
+Less efficient in terms of memory usage
+
+**For more information on interpreted and compiled languages, please see this link:**
+
+[https://www.spiceworks.com/tech/devops/articles/what-is-matlab/](https://www.spiceworks.com/tech/devops/articles/what-is-matlab/)
+
 ## Building executables
+
+Although MATLAB is an interpreted language, it provides tools to compile your code into standalone executables. Using MATLAB Compiler, you can create standalone applications or shared libraries that can be distributed to users who do not have MATLAB installed.
+
+**Pros:**
+
+Enables distribution of MATLAB code without requiring MATLAB installation
+May improve performance
+
+**Cons:**
+
+Additional step required to create executables
+May require a separate license for MATLAB Compiler
+
+**For more information on building executables, please see this link:**
+
+[https://www.mathworks.com/help/compiler/index.html](https://www.mathworks.com/help/compiler/index.html)
+
 ## Memory management
+
+MATLAB manages memory automatically, which means that you do not need to allocate or deallocate memory manually. However, understanding how MATLAB manages memory can help you write more efficient code.
+
+**Pros:**
+
+Simplifies code development
+Reduces the risk of memory leaks
+
+**Cons:**
+
+Less control over memory allocation and deallocation
+Can lead to inefficient memory usage in some cases
+
+**For more information on memory management in MATLAB, please see this link:**
+
+[https://www.mathworks.com/help/matlab/performance-and-memory.html](https://www.mathworks.com/help/matlab/performance-and-memory.html)
+
 ## Direct memory access
+
+
 ## Interfacing with other languages
+
+
 ## Interfacing with hardware
+
+
 ## Performance optimization
+
+
+
 
 
 
