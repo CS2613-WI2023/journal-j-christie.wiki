@@ -1072,7 +1072,8 @@ B = A .^ 2; % Vectorized operation, much faster than a for loop
 In this wiki, we have explored various aspects of MATLAB, from its syntax and semantics to its underlying mechanisms and optimization techniques. We have also discussed the unique features and common pitfalls that users may encounter while working with MATLAB. With a better understanding of MATLAB and its capabilities, users can leverage this powerful language to create efficient and reliable code for a wide range of applications in various domains. Whether you are a beginner or an experienced programmer, we hope that this wiki has provided valuable insights and resources to help you enhance your MATLAB programming skills.
 
 # 
-#Here are some factoids about MATLAB that the author of this wiki found interesting
+
+# Here are some factoids about MATLAB that the author of this wiki found interesting
 
 ![https://media.giphy.com/media/Kl9iAWej2mxlzvzp2O/giphy.gif](https://media.giphy.com/media/Kl9iAWej2mxlzvzp2O/giphy.gif)
 
