@@ -10,6 +10,7 @@ MATLAB offers various built-in data types, including numeric, logical, character
 
 ## Built-in data types
 MATLAB offers a variety of built-in data types that cater to different computational needs. Understanding these data types is essential for efficient programming, as they impact performance, memory usage, and overall code organization. 
+
 **Reference**: [https://www.mathworks.com/help/matlab/data-types.html](https://www.mathworks.com/help/matlab/data-types.html)
 
 ### Numeric Data Types
@@ -547,7 +548,8 @@ Can lead to significant performance improvements
 
 May require a learning curve for those unfamiliar with these concepts
 
-For more information on arrays and matrices, please see this link:
+**For more information on arrays and matrices, please see this link:**
+
 [https://www.mathworks.com/help/matlab/matlab_prog/array-vs-matrix-operations.html](https://www.mathworks.com/help/matlab/matlab_prog/array-vs-matrix-operations.html)
 
 ### Common semantics pitfalls
@@ -825,7 +827,7 @@ function result = modify_input(input)
 end
 ```
 
-If you would like to learn more about how MATLAB handles the passing af variables to functions, please see this link:
+**If you would like to learn more about how MATLAB handles the passing af variables to functions, please see this link:**
 
 [https://www.mathworks.com/help/matlab/matlab_prog/passing-arguments-to-functions.html](https://www.mathworks.com/help/matlab/matlab_prog/passing-arguments-to-functions.html)
 
@@ -1007,7 +1009,7 @@ py_module = py.importlib.import_module('my_python_module');
 result = py_module.greet('World');
 disp(char(result));
 ```
-For more information on interfacing with other languages, please see this link:
+**For more information on interfacing with other languages, please see this link:**
 
 [https://www.mathworks.com/help/matlab/external-language-interfaces.html](https://www.mathworks.com/help/matlab/external-language-interfaces.html)
 
