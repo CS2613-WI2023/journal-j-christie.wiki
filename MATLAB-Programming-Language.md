@@ -191,6 +191,10 @@ Can be overwhelming due to the sheer number of functions
 
 **Numerical integration**: Perform numerical integration using functions like trapz() for trapezoidal integration or quad() for adaptive quadrature, e.g., `area = trapz(x, y)`.
 
+**Reference:**
+
+[https://www.mathworks.com/help/matlab/matlab_prog/matlab-operators-and-special-characters.html](https://www.mathworks.com/help/matlab/matlab_prog/matlab-operators-and-special-characters.html)
+
 ## Specialized libraries
 
 Specialized libraries, or toolboxes, provide additional functionality tailored to various fields such as image processing, control systems, financial modeling, and more. These libraries enable users to implement domain-specific algorithms and techniques with ease.
@@ -218,6 +222,10 @@ x = sin(2*pi*100*t) + 0.25*randn(size(t)); % Noisy signal
 y = filter(b, a, x); % Filter the noisy signal
 ```
 
+**If you would like to learn more about MATLAB's custom libraries, please see this link:**
+
+[https://www.mathworks.com/help/simulink/libraries.html](https://www.mathworks.com/help/simulink/libraries.html)
+
 ## Importing and exporting data
 
 MATLAB provides a range of functions for importing and exporting data in various formats, such as CSV, Excel, binary, and more. This makes it easy to work with external data sets or share results with other applications.
@@ -231,7 +239,7 @@ Streamlines data import and export processes
 
 Some functions may require additional configuration or setup
 
-Example:
+**Example:**
 
 ```MATLAB
 % Import data from a CSV file
@@ -246,11 +254,17 @@ output_filename = 'results.csv';
 writetable(array2table(results), output_filename);
 ```
 
+**To learn more about importing and exporting data with MATLAB, please see this link:**
+
+[https://www.mathworks.com/help/matlab/data_analysis/importing-and-exporting-data.html](https://www.mathworks.com/help/matlab/data_analysis/importing-and-exporting-data.html)
+
 # Syntax and Semantics
 
 ## Synapse
 
 ## Syntax
+
+In this section, we covered MATLAB syntax and semantics, discussing their basic rules, unique features, and common pitfalls. We explored various aspects of the language, such as expression evaluation, variable scoping, error handling, and control structures. Additionally, we provided examples and references to further your understanding of these topics. Becoming familiar with MATLAB's syntax and semantics will enable you to write efficient, reliable, and maintainable code.
 
 ### Basic syntax rules
 
