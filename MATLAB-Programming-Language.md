@@ -4,7 +4,7 @@
 Welcome to this comprehensive wiki on MATLAB, a versatile programming language and software environment for numerical computing and data analysis. MATLAB is widely used in various fields such as engineering, physics, finance, and more. This wiki aims to provide insights into MATLAB's syntax, semantics, and underlying mechanisms, helping users to better understand and utilize the language effectively. We will also discuss the unique features, common pitfalls, and optimization techniques associated with MATLAB.
 
 # Data Structures and Libraries
-
+![https://media.giphy.com/media/26AHwZiPV1v1yi09y/giphy.gif](https://media.giphy.com/media/26AHwZiPV1v1yi09y/giphy.gif)
 ## Synapse
 MATLAB offers various built-in data types, including numeric, logical, character, string, and date and time data types. It is designed for numerical computations, with arrays and matrices as its fundamental data structures. Cell arrays allow for storage of heterogeneous data types, while structures and structure arrays enable efficient data organization with named fields. MATLAB provides a vast collection of data manipulation functions, as well as extensive standard and specialized libraries that cater to various domains. Importing and exporting data is made easy with MATLAB's support for various data formats.
 
@@ -264,6 +264,8 @@ writetable(array2table(results), output_filename);
 [https://www.mathworks.com/help/matlab/data_analysis/importing-and-exporting-data.html](https://www.mathworks.com/help/matlab/data_analysis/importing-and-exporting-data.html)
 
 # Syntax and Semantics
+
+![https://media.giphy.com/media/ifdPjn6m4WyNlnXMTj/giphy.gif](https://media.giphy.com/media/ifdPjn6m4WyNlnXMTj/giphy.gif)
 
 ## Synapse
 
@@ -589,6 +591,8 @@ Understanding these common pitfalls and being mindful of them while writing code
 
 # Supported Paradigms
 
+![https://media.giphy.com/media/lqB3D2EXRenQkpmkNb/giphy.gif](https://media.giphy.com/media/lqB3D2EXRenQkpmkNb/giphy.gif)
+
 ## Synapse
 MATLAB supports multiple programming paradigms, including procedural, object-oriented, and functional programming. This versatility enables users to choose the best paradigm for a given problem and leverage the strengths of each approach.
 
@@ -873,6 +877,7 @@ end
 
 
 # Under the Hood
+![https://media.giphy.com/media/l2Sq8EYhA66vdOfAI/giphy.gif](https://media.giphy.com/media/l2Sq8EYhA66vdOfAI/giphy.gif)
 ## Synapse
 Let's delve into the inner workings of MATLAB, a versatile scripting and interpreted language that offers ease of use and fast development cycles. Discover how MATLAB handles memory management, builds executables, interfaces with other languages, and connects with hardware. Additionally, learn about performance optimization techniques to improve code efficiency. This comprehensive section provides examples, pros and cons, and links to valuable resources for further exploration.
 
@@ -1069,6 +1074,8 @@ In this wiki, we have explored various aspects of MATLAB, from its syntax and se
 # 
 #Here are some factoids about MATLAB that the author of this wiki found interesting
 
+![https://media.giphy.com/media/Kl9iAWej2mxlzvzp2O/giphy.gif](https://media.giphy.com/media/Kl9iAWej2mxlzvzp2O/giphy.gif)
+
 ## Origins of MATLAB: 
 MATLAB was created by Cleve Moler in the late 1970s as a simple calculator for linear algebra operations, designed to help students at the University of New Mexico avoid tedious calculations. Read more about MATLAB's history here [https://www.mathworks.com/company/newsletters/articles/a-brief-history-of-matlab.html](https://www.mathworks.com/company/newsletters/articles/a-brief-history-of-matlab.html) and here [https://en.wikipedia.org/wiki/MATLAB#Origins](https://en.wikipedia.org/wiki/MATLAB#Origins).
 
@@ -1087,7 +1094,7 @@ Launched in 2001, MATLAB Central is an online community for MATLAB and Simulink 
 ## L-shaped membrane logo: 
 The famous MATLAB logo, an L-shaped membrane, is derived from a 16-by-16 matrix eigenvalue problem. Learn about the story behind the logo at [MathWorks](https://www.mathworks.com/content/dam/mathworks/tag-team/Objects/t/72943_92021v00Cleve_L_Shaped_Membrane_Nov_2003.pdf).
 
-
+![https://media.giphy.com/media/cVkD7lLFb6oCm4hUTX/giphy.gif](https://media.giphy.com/media/cVkD7lLFb6oCm4hUTX/giphy.gif)
 
 
 
