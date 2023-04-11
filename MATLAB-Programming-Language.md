@@ -1,3 +1,6 @@
+# Introduction
+Welcome to this comprehensive wiki on MATLAB, a versatile programming language and software environment for numerical computing and data analysis. MATLAB is widely used in various fields such as engineering, physics, finance, and more. This wiki aims to provide insights into MATLAB's syntax, semantics, and underlying mechanisms, helping users to better understand and utilize the language effectively. We will also discuss the unique features, common pitfalls, and optimization techniques associated with MATLAB.
+
 # Data Structures and Libraries
 
 ## Synapse
@@ -1058,6 +1061,29 @@ B = A .^ 2; % Vectorized operation, much faster than a for loop
 
 [https://www.mathworks.com/help/parallel-computing/index.html](https://www.mathworks.com/help/parallel-computing/index.html)
 
+# Conclusion
+In this wiki, we have explored various aspects of MATLAB, from its syntax and semantics to its underlying mechanisms and optimization techniques. We have also discussed the unique features and common pitfalls that users may encounter while working with MATLAB. With a better understanding of MATLAB and its capabilities, users can leverage this powerful language to create efficient and reliable code for a wide range of applications in various domains. Whether you are a beginner or an experienced programmer, we hope that this wiki has provided valuable insights and resources to help you enhance your MATLAB programming skills.
+
+# 
+#Here are some factoids about MATLAB that the author of this wiki found interesting
+
+## Origins of MATLAB: 
+MATLAB was created by Cleve Moler in the late 1970s as a simple calculator for linear algebra operations, designed to help students at the University of New Mexico avoid tedious calculations. Read more about MATLAB's history here [https://www.mathworks.com/company/newsletters/articles/a-brief-history-of-matlab.html](https://www.mathworks.com/company/newsletters/articles/a-brief-history-of-matlab.html) and here [https://en.wikipedia.org/wiki/MATLAB#Origins](https://en.wikipedia.org/wiki/MATLAB#Origins).
+
+## Company formation: 
+In 1984, Cleve Moler, John Little, and Steve Bangert founded MathWorks to commercialize MATLAB and make it more widely available. Learn more about MathWorks and its founders at [https://www.mathworks.com/company.html](https://www.mathworks.com/company.html).
+
+## Toolbox expansion: 
+Over the years, MATLAB has grown to include a wide range of specialized toolboxes for various disciplines, including signal processing, image processing, control systems, and more. Explore the available toolboxes at [MathWorks](https://www.mathworks.com/products.html).
+
+## MATLAB and Simulink: 
+Simulink, a companion software to MATLAB, was introduced in 1990. It provides a graphical environment for modeling, simulating, and analyzing dynamic systems. Learn more about Simulink at [MathWorks](https://www.mathworks.com/products/simulink.html).
+
+## MATLAB Central: 
+Launched in 2001, MATLAB Central is an online community for MATLAB and Simulink users to share code, ask questions, and learn from one another. Check out MATLAB Central at [MathWorks](https://www.mathworks.com/matlabcentral/).
+
+## L-shaped membrane logo: 
+The famous MATLAB logo, an L-shaped membrane, is derived from a 16-by-16 matrix eigenvalue problem. Learn about the story behind the logo at [MathWorks](https://www.mathworks.com/content/dam/mathworks/tag-team/Objects/t/72943_92021v00Cleve_L_Shaped_Membrane_Nov_2003.pdf).
 
 
 
