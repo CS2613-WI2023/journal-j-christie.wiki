@@ -1,6 +1,7 @@
 # Data Structures and Libraries
 
 ## Synapse
+MATLAB offers various built-in data types, including numeric, logical, character, string, and date and time data types. It is designed for numerical computations, with arrays and matrices as its fundamental data structures. Cell arrays allow for storage of heterogeneous data types, while structures and structure arrays enable efficient data organization with named fields. MATLAB provides a vast collection of data manipulation functions, as well as extensive standard and specialized libraries that cater to various domains. Importing and exporting data is made easy with MATLAB's support for various data formats.
 
 ## Built-in data types
 MATLAB offers a variety of built-in data types that cater to different computational needs. Understanding these data types is essential for efficient programming, as they impact performance, memory usage, and overall code organization.
@@ -274,9 +275,9 @@ c = a + b; % Perform a calculation
 disp(c); % Display the result
 ```
 
-**For more information on the basic syntax of MATLAB please see this link:**
+**For more information on the basic syntax of MATLAB, please see this link:**
 
-[https://www.mathworks.com/help/matlab/matlab_prog/matlab-syntax.html](https://www.mathworks.com/help/matlab/matlab_prog/matlab-syntax.html)
+[https://www.tutorialspoint.com/matlab/matlab_syntax.htm](https://www.tutorialspoint.com/matlab/matlab_syntax.htm)
 
 ### Variables and assignment
 
@@ -299,9 +300,9 @@ x = 42;
 y = 'Hello, World!';
 z = [1, 2, 3];
 ```
-**If you would like to learn more about assigning values to variables please see this link:**
+**If you would like to learn more about assigning values to variables, please see this link:**
 
-[https://www.mathworks.com/help/matlab/matlab_prog/assign-values-to-variables.html](https://www.mathworks.com/help/matlab/matlab_prog/assign-values-to-variables.html)
+[https://www.mathworks.com/help/matlab/ref/assignin.html](https://www.mathworks.com/help/matlab/ref/assignin.html)
 
 ### Operators
 MATLAB supports a wide range of operators, including arithmetic, relational, logical, and bitwise operators, as well as specialized operators for array and matrix operations.
@@ -328,66 +329,529 @@ e = a ^ b; % Exponentiation
 f = a > b; % Relational operator (greater than)
 ```
 
-**If you would like to learn more about the operators used by MATLAB please see this link:**
+**If you would like to learn more about the operators used by MATLAB, please see this link:**
 
 [https://www.mathworks.com/help/matlab/matlab_prog/matlab-operators-and-special-characters.html](https://www.mathworks.com/help/matlab/matlab_prog/matlab-operators-and-special-characters.html)
 
 ### Control structures (loops, conditionals)
 
+MATLAB supports various control structures, such as loops (for, while) and conditionals (if, else, elseif), enabling complex code execution patterns.
+
+**Pros:**
+
+Intuitive syntax
+Supports nested control structures
+
+**Cons:**
+
+Indentation is not enforced, which can lead to less readable code
+
+**Example:**
+```MATLAB
+% Control structures in MATLAB
+for i = 1:5
+    if i == 3
+        disp('Three');
+    else
+        disp(i);
+    end
+end
+```
+**If you would like to learn more about how MATLAB uses control structures, please see this link:**
+
+[https://www.mathworks.com/help/matlab/control-flow.html](https://www.mathworks.com/help/matlab/control-flow.html)
+
 ### Functions and scripts
+Functions and scripts are fundamental building blocks of MATLAB code, allowing for modularization and reusability. Functions encapsulate specific tasks and can return outputs, while scripts are sequences of MATLAB commands stored in a file.
+
+**Pros:**
+
+Encourages modular and reusable code
+Supports function nesting and recursion
+
+**Cons:**
+
+Function visibility and scope can be confusing
+
+**Example:**
+
+```MATLAB
+% A simple MATLAB function
+function y = add(x1, x2)
+    y = x1 + x2;
+end
+
+% Call the function from a script or the command window
+result = add(5, 3); % result = 8
+```
+**If you would like to learn more about how MATLAB uses functions and scripts, please see this link:**
+
+[https://www.mathworks.com/help/matlab/matlab_prog/scripts-and-functions.html](https://www.mathworks.com/help/matlab/matlab_prog/scripts-and-functions.html)
 
 ### Unique MATLAB syntax features
 
+MATLAB has several unique syntax features that enhance its capabilities, such as array and matrix operations, automatic broadcasting, and the colon operator for generating sequences. For the purposes of this wiki we will only look at the colon operator.
+
+**Pros:**
+
+Enhances MATLAB's core capabilities
+Enables more efficient and expressive code
+
+**Cons:**
+
+Learning curve for those new to MATLAB
+
+**Example:**
+```MATLAB
+% Unique syntax feature: colon operator
+sequence = 1:2:10; % Generates a sequence from 1 to 10 with a step of 2: [1, 3, 5, 7, 9]
+```
+
+**If you would like to read more about the colon operator, please see this link:**
+
+[https://www.mathworks.com/help/matlab/ref/colon.html](https://www.mathworks.com/help/matlab/ref/colon.html)
+
 ### Common syntax pitfalls
+Understanding common syntax pitfalls can help you avoid mistakes and improve the reliability of your code. Some pitfalls include forgetting semicolons, confusing matrix and element-wise operations, and misusing function handles.
+
+**Pros:**
+
+Improved code reliability
+Better understanding of potential issues
+
+**Cons:**
+
+Requires diligence to avoid pitfalls
+
+**Example:**
+
+```MATLAB
+% Common syntax pitfall: forgetting the semicolon
+A = rand(5); % Generates a 5x5 matrix of random numbers
+B = A * A; % Matrix multiplication without a semicolon, which will display the result in the command window
+C = A .* A; % Element-wise multiplication with a semicolon, suppressing the output
+```
+**Here is a link to some other useful tips for coding with MATLAB:**
+
+[https://www.mathworks.com/help/matlab/matlab_prog/techniques-for-improving-performance.html](https://www.mathworks.com/help/matlab/matlab_prog/techniques-for-improving-performance.html)
 
 ## Semantics
 ### Expression evaluation
+MATLAB evaluates expressions based on standard mathematical precedence rules. Parentheses can be used to enforce a specific order of evaluation. Understanding how MATLAB evaluates expressions is crucial to avoid unintended results in your calculations.
+
+**Pros:**
+
+Intuitive expression evaluation for those familiar with mathematical conventions
+Flexible manipulation of evaluation order using parentheses
+
+**Cons:**
+
+Possible misunderstandings for those not familiar with standard mathematical conventions
+
+**Example:**
+```MATLAB
+% Expression evaluation example
+result = 2 + 3 * 4; % Result is 14, not 20
+```
+
+
 ### Variable scoping and lifetime
+
+MATLAB uses function-level scoping for variables, which means that variables defined within a function are only accessible within that function. Variables created in the base workspace have a global scope, and their lifetime lasts until they are cleared or overwritten.
+
+**Pros:**
+
+Clear separation of function-level and global scopes
+Reduced risk of unintended variable access or modification
+
+**Cons:**
+
+Limited support for more complex scoping patterns
+
+**Example:**
+
+```MATLAB
+function result = myFunction(x)
+    a = 2; % 'a' is only accessible within myFunction
+    result = a * x;
+end
+
+y = myFunction(3); % 'y' is defined in the base workspace and has a global scope
+```
+
+**For more information on variable scoping in MATLAB, please see this link:**
+
+[https://www.mathworks.com/help/matlab/scope-variables-and-generate-names.html](https://www.mathworks.com/help/matlab/scope-variables-and-generate-names.html)
+
 ### Error handling
+MATLAB provides various mechanisms for error handling, such as try-catch blocks and the error function. Proper error handling allows for more robust and maintainable code.
+
+**Pros:**
+
+Enables graceful recovery from errors
+Improves code robustness and maintainability
+
+**Cons:**
+
+Can make code more complex
+
+**Example:**
+```MATLAB
+function result = safeDivision(a, b)
+    try
+        result = a / b;
+    catch
+        warning('Division by zero. Returning Inf.');
+        result = Inf;
+    end
+end
+
+x = safeDivision(1, 0); % Displays a warning and returns Inf
+```
+
+**For more information on error handling please refer to this link:**
+
+[https://www.mathworks.com/help/matlab/error-handling.html](https://www.mathworks.com/help/matlab/error-handling.html)
+
 ### Unique MATLAB semantics features
+MATLAB offers several unique semantic features, such as vectorization and broadcasting, which allow for efficient and intuitive manipulation of arrays and matrices.
+
+**Pros:**
+
+Simplifies array and matrix operations
+Can lead to significant performance improvements
+
+**Cons:**
+
+May require a learning curve for those unfamiliar with these concepts
+
+For more information on arrays and matrices, please see this link:
+[https://www.mathworks.com/help/matlab/matlab_prog/array-vs-matrix-operations.html](https://www.mathworks.com/help/matlab/matlab_prog/array-vs-matrix-operations.html)
+
 ### Common semantics pitfalls
+MATLAB users can encounter common pitfalls related to semantics, such as:
+
+-Confusing matrix and element-wise operations
+-Mismatched array dimensions in operations
+-Incorrect use of parentheses in expressions
+
+Being aware of these pitfalls helps prevent unexpected results and ensures more reliable code.
+
+**Example:**
+
+```MATLAB
+% Confusing matrix and element-wise operations
+A = [1, 2; 3, 4];
+B = [5, 6; 7, 8];
+
+% Incorrect: Matrix multiplication
+C = A * B;
+
+% Correct: Element-wise multiplication
+C = A .* B;
+
+% Mismatched array dimensions in operations
+A = [1, 2; 3, 4];
+B = [5, 6, 7; 8, 9, 10];
+
+% Incorrect: Trying to add matrices with different dimensions
+C = A + B; % This will result in an error
+
+% Incorrect use of parentheses in expressions
+result1 = 2 + 3 * 4; % Result is 14 (correct)
+result2 = (2 + 3) * 4; % Result is 20 (incorrect)
+```
+
+Understanding these common pitfalls and being mindful of them while writing code will help you avoid errors and improve the overall quality of your MATLAB programs.
+
+**More common errors can be found here:**
+
+[https://sodocumentation.net/matlab/topic/973/common-mistakes-and-errors](https://sodocumentation.net/matlab/topic/973/common-mistakes-and-errors)
 
 # Supported Paradigms
+
 ## Synapse
+MATLAB supports multiple programming paradigms, including procedural, object-oriented, and functional programming. This versatility enables users to choose the best paradigm for a given problem and leverage the strengths of each approach.
+
 ## Procedural programming
+
+MATLAB supports procedural programming, allowing users to write programs as a sequence of instructions or steps to be executed in order. In procedural programming, functions and subroutines are used to modularize and organize code, which makes it easier to understand and maintain.
+
+In MATLAB, you can create script files (with the '.m' extension) that contain a series of commands and function calls. You can also define custom functions using the function keyword, which encapsulates specific tasks or calculations. Variables in MATLAB are used to store data, and control structures such as loops (for, while) and conditionals (`if`, `elseif`, `else`, `switch`, `case`) help manage the flow of execution.
+
+MATLAB's extensive built-in library of mathematical, statistical, and scientific functions, along with its support for arrays and matrices, makes it an excellent choice for procedural programming, particularly for numerical computing tasks.
+
+**To learn more about MATLAB's support for procedural programming, you can visit:**
+
+[https://www.mathworks.com/help/matlab/procedural-programming.html](https://www.mathworks.com/help/matlab/procedural-programming.html)
+
 ## Object-oriented programming
-### Defining a class
+MATLAB supports object-oriented programming, a paradigm that focuses on creating reusable code and organizing it into classes and objects. This approach enhances code organization, maintainability, and scalability.
 
-### Class properties
+**Pros:**
 
-### Class methods
+Encourages modular and reusable code
+Enhances code organization and maintainability
+Facilitates modeling of complex systems
 
-### Static methods
+**Cons:**
 
-### Inheritance and polymorphism
+Learning curve for those new to object-oriented programming
 
-### Encapsulation and access control
+**Here is an example of a class structure in MATLAB:**
+```MATLAB
+% File: MyClass.m
+classdef MyClass
+    properties
+        Value
+    end
+    methods
+        function obj = set_value(obj, value)
+            obj.Value = value;
+        end
+        function display_value(obj)
+            disp(obj.Value);
+        end
+    end
+end
+```
+### Here are some more specific examples of how to structure a class using MATLAB:
 
-### First-class functions as objects
+**Defining a class**: Use the `'classdef'` keyword to define a class and create a new file with a `'.m'` extension.
+```MATLAB
+classdef MyClass
+end
+```
+**Class properties**: Store data for custom objects and can be accessed and modified through methods or directly by the object's users.
+```MATLAB
+classdef MyClass
+    properties
+        myProperty
+    end
+end
+```
+**Class methods**: Provide functionality for custom objects and operate on the properties of instances of a class.
+```MATLAB
+classdef MyClass
+    methods
+        function greet(obj)
+            disp('Hello, world!');
+        end
+    end
+end
+```
+**Static methods**: Provide functionality at the class level, not tied to specific object instances.
+```MATLAB
+classdef MyClass
+    methods (Static)
+        function greetStatic()
+            disp('Hello, world (static)!');
+        end
+    end
+end
+```
+**Inheritance and polymorphism**: Allow for the creation of related classes, code reusability, and the implementation of different methods under the same name.
+```MATLAB
+classdef ParentClass
+    methods
+        function greet(obj)
+            disp('Hello from ParentClass');
+        end
+    end
+end
 
-### Best practices
+classdef ChildClass < ParentClass
+    methods
+        function greet(obj)
+            disp('Hello from ChildClass');
+        end
+    end
+end
+```
+**Encapsulation and access control**: Ensure data integrity by restricting access to class properties and methods.
+```MATLAB
+classdef MyClass
+    properties (Access = private)
+        myPrivateProperty
+    end
+    methods
+        function setPrivateProperty(obj, value)
+            obj.myPrivateProperty = value;
+        end
+    end
+end
+```
+**First-class functions as objects**: MATLAB supports first-class functions, which can be treated as objects and passed as arguments to other functions.
+```MATLAB
+function result = apply(func, x)
+    result = func(x);
+end
+
+square = @(x) x^2;
+result = apply(square, 5);
+```
+### OOP best practices: 
+
+-Design classes with clear responsibilities.
+
+-Use inheritance judiciously, only when a clear parent-child relationship exists.
+
+-Ensure proper encapsulation by using access modifiers for properties and methods, such as `private`, `protected`, or `public`.
 
 ## Functional programming
 
-### First-class functions and their use
+MATLAB supports functional programming to some extent, allowing for a more mathematical approach to problem-solving. This paradigm encourages the use of functions as first-class objects and focuses on the application of functions and immutability rather than changing the state of objects.
 
-### Higher-order functions
+**Pros:**
 
-### Anonymous functions (lambdas)
+Encourages modular and reusable code
+Facilitates mathematical modeling
+Helps avoid side effects and improve code reliability
 
-### Function handles
+**Cons:**
 
-### Map, reduce, and filter operations
+Can be less intuitive for certain problems
+Potential performance issues due to immutability
 
-### Recursion
+**Simple example of MATLAB's use of functional programming:**
+```MATLAB
+A = [1, 2, 3, 4];
+B = arrayfun(@(x) x * 2, A);
+```
+### Here we will discuss, more inadeptly, some of the features MATLAB has for supporting the functional programming paradigm.
 
-### Best practices
+**First-class functions and their use**: Functions can be treated as objects, passed as arguments, and returned as values from other functions.
+```MATLAB
+function result = apply(func, x)
+    result = func(x);
+end
 
-## Pass-by-value vs. pass-by-reference
-## Static and dynamic typing
-## Polymorphism and inheritance
+function square(x)
+    result = x^2;
+end
+
+result = apply(@square, 5);
+```
+**Higher-order functions**: Functions that take other functions as input or return functions as output.
+```MATLAB
+
+**Anonymous functions (lambdas)**: Functions defined without a name, using the `'@'` symbol, which allows for concise function definitions.
+```MATLAB
+function result = compose(func1, func2, x)
+    result = func1(func2(x));
+end
+
+result = compose(@square, @sqrt, 4);
+```
+**Function handles**: References to functions that can be stored in variables and passed to other functions.
+```MATLAB
+funcHandle = @sin;
+result = funcHandle(pi/2);
+```
+**Map, reduce, and filter operations**: Apply functions to elements of arrays, combine elements using a function, and filter elements based on a condition.
+```MATLAB
+array = 1:10;
+
+% Map
+squaredArray = arrayfun(@(x) x^2, array);
+
+% Reduce
+sumOfArray = sum(array);
+
+% Filter
+evenArray = array(array % 2 == 0);
+```
+**Recursion**: Functions calling themselves to solve problems by breaking them down into smaller subproblems.
+```MATLAB
+
+**Best practices**: Use functions to promote code modularity and reusability, avoid side effects, and favor immutability.
+```MATLAB
+function result = factorial(n)
+    if n == 1
+        result = 1;
+    else
+        result = n * factorial(n - 1);
+    end
+end
+
+result = factorial(5);
+```
+
+**If you would like to learn more about how MATLAB supports the functional programming paradigm, please see this link:**
+
+[https://www.mathworks.com/help/matlab/functional-programming-constructs.html](https://www.mathworks.com/help/matlab/functional-programming-constructs.html)
+
+## Pass-by-value
+In MATLAB, function arguments are passed by value, meaning a copy of the variable is created when passed to a function. However, MATLAB uses a copy-on-write mechanism to optimize memory usage, which acts like pass-by-reference until the function modifies the argument.
+
+**Pros:**
+
+Avoids unintended side effects
+Simplifies function semantics
+
+**Cons:**
+
+Potential performance overhead for large data structures
+
+**Example:**
+```MATLAB
+function result = modify_input(input)
+    input = input * 2;
+    result = input;
+end
+```
+
+If you would like to learn more about how MATLAB handles the passing af variables to functions, please see this link:
+
+[https://www.mathworks.com/help/matlab/matlab_prog/passing-arguments-to-functions.html](https://www.mathworks.com/help/matlab/matlab_prog/passing-arguments-to-functions.html)
+
+## Dynamic typing
+MATLAB uses dynamic typing, which means that variable types are determined at runtime, allowing for flexibility in variable assignment and function definitions.
+
+**Pros:**
+
+Provides flexibility and ease of use
+Enables rapid prototyping and exploration
+
+**Cons:**
+
+Can lead to runtime errors and type-related bugs
+May reduce performance compared to statically typed languages
+
+**Example:**
+```MATLAB
+a = 42;
+a = 'Hello, world!';
+```
+
+**To read more about how MATLAB supports dynamic typing, please see this link:**
+
+[https://www.mathworks.com/help/matlab/matlab_prog/dynamic-typing.html](https://www.mathworks.com/help/matlab/matlab_prog/dynamic-typing.html)
+
 ## Multiple inheritance and mixins
-## MATLAB's approach to paradigms
+
+MATLAB does not support multiple inheritance but provides an alternative called mixin inheritance. Mixins are used to inherit from multiple parent classes and allow for greater flexibility in class design.
+
+**Example:**
+```MATLAB
+% File: Flyable.m
+classdef (Abstract) Flyable
+    methods
+        function fly(~)
+            disp('I can fly');
+        end
+    end
+end
+
+% File: Bird.m
+classdef Bird < Animal & Flyable
+end
+```
+
+**If you would like to read more about how MATLAB uses mixin inheritance, please see this link:**
+
+[https://www.mathworks.com/help/matlab/matlab_oop/mixin-inheritance.html](https://www.mathworks.com/help/matlab/matlab_oop/mixin-inheritance.html)
+
 
 # Under the Hood
 ## Synapse
