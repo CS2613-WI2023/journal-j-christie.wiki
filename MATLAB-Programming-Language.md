@@ -1,3 +1,5 @@
+![http://matlab.enge.vt.edu/Images/MATLAB.png](http://matlab.enge.vt.edu/Images/MATLAB.png)
+
 # Introduction
 Welcome to this comprehensive wiki on MATLAB, a versatile programming language and software environment for numerical computing and data analysis. MATLAB is widely used in various fields such as engineering, physics, finance, and more. This wiki aims to provide insights into MATLAB's syntax, semantics, and underlying mechanisms, helping users to better understand and utilize the language effectively. We will also discuss the unique features, common pitfalls, and optimization techniques associated with MATLAB.
 
@@ -265,9 +267,9 @@ writetable(array2table(results), output_filename);
 
 ## Synapse
 
-## Syntax
-
 In this section, we covered MATLAB syntax and semantics, discussing their basic rules, unique features, and common pitfalls. We explored various aspects of the language, such as expression evaluation, variable scoping, error handling, and control structures. Additionally, we provided examples and references to further your understanding of these topics. Becoming familiar with MATLAB's syntax and semantics will enable you to write efficient, reliable, and maintainable code.
+
+## Syntax
 
 ### Basic syntax rules
 
@@ -872,7 +874,7 @@ end
 
 # Under the Hood
 ## Synapse
-
+Let's delve into the inner workings of MATLAB, a versatile scripting and interpreted language that offers ease of use and fast development cycles. Discover how MATLAB handles memory management, builds executables, interfaces with other languages, and connects with hardware. Additionally, learn about performance optimization techniques to improve code efficiency. This comprehensive section provides examples, pros and cons, and links to valuable resources for further exploration.
 
 ## Scripting
 MATLAB is often referred to as a scripting language due to its ease of use and interpreted nature. Scripting languages typically emphasize simplicity and are best suited for automating tasks and data manipulation. On the other hand, programming languages are more powerful and versatile, designed for creating complex software applications.
