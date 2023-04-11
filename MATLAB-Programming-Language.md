@@ -744,7 +744,7 @@ Potential performance issues due to immutability
 A = [1, 2, 3, 4];
 B = arrayfun(@(x) x * 2, A);
 ```
-### Here we will discuss, more inadeptly, some of the features MATLAB has for supporting the functional programming paradigm.
+### Here we will discuss, more comprehensively, some of the features MATLAB has for supporting the functional programming paradigm.
 
 **First-class functions and their use**: Functions can be treated as objects, passed as arguments, and returned as values from other functions.
 ```MATLAB
@@ -759,8 +759,24 @@ end
 result = apply(@square, 5);
 ```
 **Higher-order functions**: Functions that take other functions as input or return functions as output.
-```MATLAB
 
+```MATLAB
+function result = apply_double(func, x)
+    % A higher-order function that takes a function 'func' and a value 'x' as input
+    % and applies the function twice to the value, returning the result.
+
+    result = func(func(x));
+end
+
+% Define an example function (a simple increment function)
+increment = @(x) x + 1;
+
+% Use the higher-order function to apply the increment function twice to a value
+value = 3;
+result = apply_double(increment, value);
+
+disp(['Applying the increment function twice to ', num2str(value), ' gives ', num2str(result)]);
+```
 **Anonymous functions (lambdas)**: Functions defined without a name, using the `'@'` symbol, which allows for concise function definitions.
 ```MATLAB
 function result = compose(func1, func2, x)
@@ -769,12 +785,14 @@ end
 
 result = compose(@square, @sqrt, 4);
 ```
+
 **Function handles**: References to functions that can be stored in variables and passed to other functions.
 ```MATLAB
 funcHandle = @sin;
 result = funcHandle(pi/2);
 ```
 **Map, reduce, and filter operations**: Apply functions to elements of arrays, combine elements using a function, and filter elements based on a condition.
+
 ```MATLAB
 array = 1:10;
 
@@ -786,11 +804,28 @@ sumOfArray = sum(array);
 
 % Filter
 evenArray = array(array % 2 == 0);
+
 ```
 **Recursion**: Functions calling themselves to solve problems by breaking them down into smaller subproblems.
 ```MATLAB
+function result = factorial(n)
+    % A recursive function to calculate the factorial of a non-negative integer 'n'
 
+    if n == 0
+        result = 1;
+    else
+        result = n * factorial(n - 1);
+    end
+end
+
+% Calculate the factorial of a non-negative integer using the recursive function
+value = 5;
+result = factorial(value);
+
+disp(['The factorial of ', num2str(value), ' is ', num2str(result)]);
+```
 **Best practices**: Use functions to promote code modularity and reusability, avoid side effects, and favor immutability.
+
 ```MATLAB
 function result = factorial(n)
     if n == 1
