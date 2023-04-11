@@ -9,7 +9,8 @@ Welcome to this comprehensive wiki on MATLAB, a versatile programming language a
 MATLAB offers various built-in data types, including numeric, logical, character, string, and date and time data types. It is designed for numerical computations, with arrays and matrices as its fundamental data structures. Cell arrays allow for storage of heterogeneous data types, while structures and structure arrays enable efficient data organization with named fields. MATLAB provides a vast collection of data manipulation functions, as well as extensive standard and specialized libraries that cater to various domains. Importing and exporting data is made easy with MATLAB's support for various data formats.
 
 ## Built-in data types
-MATLAB offers a variety of built-in data types that cater to different computational needs. Understanding these data types is essential for efficient programming, as they impact performance, memory usage, and overall code organization.
+MATLAB offers a variety of built-in data types that cater to different computational needs. Understanding these data types is essential for efficient programming, as they impact performance, memory usage, and overall code organization. 
+**Reference**: [https://www.mathworks.com/help/matlab/data-types.html](https://www.mathworks.com/help/matlab/data-types.html)
 
 ### Numeric Data Types
 
